@@ -2,8 +2,6 @@ import { describe, expect, it, vi } from "vitest";
 import { contactFields } from "@/lib/contact/types";
 import { createRateLimiter } from "@/lib/rate-limit";
 import { contactSchema } from "@/lib/validations/contact";
-import { waitlistSchema } from "@/lib/validations/waitlist";
-import { waitlistFields } from "@/lib/waitlist/types";
 import { processFormSubmission } from "./process-submission";
 import { HONEYPOT_FIELD } from "./types";
 
@@ -11,9 +9,9 @@ const validContact = {
   name: "Asha Rao",
   email: "asha@example.com",
   phone: "+91 98765 43210",
-  company: "Example Pvt Ltd",
-  interest: "ai-agents",
-  message: "We'd like an AI agent to answer customer questions.",
+  company: "United Kingdom",
+  interest: "knee-replacement",
+  message: "I need a knee replacement and would like a quote.",
 };
 
 function form(fields: Record<string, string>) {
@@ -53,7 +51,7 @@ describe("processFormSubmission — contact form", () => {
     expect(options.onValid).toHaveBeenCalledWith(
       expect.objectContaining({
         email: "asha@example.com",
-        interest: "ai-agents",
+        interest: "knee-replacement",
       }),
     );
   });
@@ -146,37 +144,5 @@ describe("processFormSubmission — contact form", () => {
       expect(result.message).toBe("Please try again.");
       expect(result.values?.email).toBe("asha@example.com");
     }
-  });
-});
-
-describe("processFormSubmission — waitlist", () => {
-  const waitlistOptions = () => ({
-    schema: waitlistSchema,
-    fields: waitlistFields,
-    enabled: true,
-    clientKey: "1.2.3.4",
-    limiter: createRateLimiter({ limit: 5, windowMs: 60_000 }),
-    onValid: vi.fn(async () => {}),
-    messages: { disabled: "Off.", failure: "Try again." },
-  });
-
-  it("normalises the email to lowercase", async () => {
-    const options = waitlistOptions();
-    const result = await processFormSubmission(
-      form({ email: "  Asha@Example.COM " }),
-      options,
-    );
-    expect(result).toEqual({ status: "success" });
-    expect(options.onValid).toHaveBeenCalledWith({ email: "asha@example.com" });
-  });
-
-  it("rejects an invalid email", async () => {
-    const result = await processFormSubmission(
-      form({ email: "nope" }),
-      waitlistOptions(),
-    );
-    expect(result.status === "error" && result.fieldErrors?.email).toMatch(
-      /valid email/,
-    );
   });
 });

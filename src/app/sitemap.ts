@@ -1,24 +1,32 @@
 import type { MetadataRoute } from "next";
-import { serviceHref, services } from "@/content/services";
 import { siteConfig } from "@/content/site-config";
 
-/** Every public page, for search engines. Service pages are added automatically. */
-export default function sitemap(): MetadataRoute.Sitemap {
-  const pages: { path: string; priority: number }[] = [
-    { path: "", priority: 1 },
-    { path: "/services", priority: 0.9 },
-    ...services.map((s) => ({ path: serviceHref(s.slug), priority: 0.9 })),
-    { path: "/training", priority: 0.8 },
-    { path: "/products", priority: 0.7 },
-    { path: "/about", priority: 0.7 },
-    { path: "/contact", priority: 0.8 },
-    { path: "/privacy", priority: 0.3 },
-    { path: "/terms", priority: 0.3 },
-  ];
+/** The English page and its five European language versions. */
+const languages = ["de", "fr", "it", "es", "nl"] as const;
 
-  return pages.map(({ path, priority }) => ({
-    url: `${siteConfig.url}${path}`,
-    changeFrequency: "monthly",
-    priority,
-  }));
+export default function sitemap(): MetadataRoute.Sitemap {
+  const alternates = {
+    languages: {
+      en: `${siteConfig.url}/`,
+      ...Object.fromEntries(
+        languages.map((code) => [code, `${siteConfig.url}/${code}`]),
+      ),
+      "x-default": `${siteConfig.url}/`,
+    },
+  };
+
+  return [
+    {
+      url: `${siteConfig.url}/`,
+      changeFrequency: "monthly",
+      priority: 1,
+      alternates,
+    },
+    ...languages.map((code) => ({
+      url: `${siteConfig.url}/${code}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+      alternates,
+    })),
+  ];
 }

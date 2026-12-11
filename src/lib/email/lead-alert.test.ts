@@ -13,7 +13,7 @@ const lead = {
 describe("buildLeadAlert", () => {
   it("includes the enquiry details in a readable plain-text email", () => {
     const { subject, text } = buildLeadAlert(lead, "AI Agents");
-    expect(subject).toBe("New enquiry: AI Agents — Asha Rao");
+    expect(subject).toBe("New Tideveda enquiry: AI Agents — Asha Rao");
     expect(text).toContain("Email:    asha@example.com");
     expect(text).toContain("Phone:    —");
     expect(text).toContain("We'd like an AI agent.\nPlease call me.");

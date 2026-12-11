@@ -40,3 +40,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Language pages built from public/index.html by scripts/build-language-pages.mjs
+/public/de/
+/public/fr/
+/public/it/
+/public/es/
+/public/nl/

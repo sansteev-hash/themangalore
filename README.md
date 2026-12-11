@@ -1,6 +1,16 @@
-# TheMangalore.in
+# Tideveda on TheMangalore.in
 
-**Build Smarter. Grow Faster.** The website for TheMangalore.in, an AI-first technology company in Mangalore, India.
+**Heal by the sea. Restore in the hills.** The website for Tideveda, a medical and wellness travel company in Mangaluru, India, served at www.themangalore.in.
+
+## How the site is built
+
+- The whole site is one static page: `public/index.html`. `next.config.ts` serves it at `/`, and its sections are reached by `#links` (for example `/#packages`).
+- Old TheMangalore.in addresses (`/services`, `/contact`, …) redirect to the matching section.
+- The free-quote form posts to `/api/enquiry` (`src/app/api/enquiry/route.ts`), which validates the request, saves it in Supabase (`leads` table; the `company` column holds the visitor's country) and emails an alert through Resend.
+- Language pages (`/de`, `/fr`, `/it`, `/es`, `/nl`) are built from `public/index.html` by `scripts/build-language-pages.mjs` before every `dev` and `build`. Don't edit the generated `public/<lang>/` folders.
+- SEO: page titles, descriptions, canonical and `hreflang` links, Open Graph images, JSON-LD (TravelAgency, WebSite, FAQPage), `sitemap.xml` with language alternates and `robots.txt`.
+- Security: strict headers (CSP, HSTS, X-Frame-Options and more) in `next.config.ts`, and `public/.well-known/security.txt` (update its `Expires` date before December 2027).
+- To edit text, prices or packages, edit `public/index.html`.
 
 ## Tech stack
 

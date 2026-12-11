@@ -664,9 +664,9 @@ details p{margin:0 0 14px}
   <button class="btn" type="submit" id="cSend">Send my request</button>
   <div id="sent" class="note" style="margin-top:18px;display:none" role="status"><p style="margin:0"><b>Thank you. We've received your request.</b> We'll reply by email within 48 hours. Please check your spam folder if you don't see it.</p></div>
   <div id="done" class="note" style="margin-top:18px" role="status">
-   <p><b>We couldn't send your request just now.</b> Please copy it below and email it to hello@themangalore.in, or WhatsApp +91 63665 07370.</p>
+   <p><b>We couldn't send your request just now.</b> Please send it to us on WhatsApp or by email instead. Your details are already filled in.</p>
    <textarea id="cOut" readonly></textarea>
-   <p style="margin-top:10px"><button class="btn" type="button" id="cCopy">Copy request</button> <span id="cCopied" class="small"></span></p>
+   <p style="margin-top:10px;display:flex;flex-wrap:wrap;gap:10px;align-items:center"><a class="btn" id="cWa" href="https://wa.me/916366507370" target="_blank" rel="noopener" style="background:#1f8f4e;color:#fff">Send on WhatsApp</a><a class="btn" id="cMail" href="mailto:hello@themangalore.in">Send by email</a><button class="btn" type="button" id="cCopy" style="background:transparent;color:var(--sea);box-shadow:inset 0 0 0 2px var(--sea)">Copy request</button> <span id="cCopied" class="small"></span></p>
   </div>
  </form>
  <div>
@@ -848,6 +848,7 @@ $('#cform').addEventListener('submit',async e=>{
   const sel=$('#cTreat'),treat=sel.options[sel.selectedIndex].text;
   const msg=(`Treatment: ${treat}\nPreferred language: ${$('#cLang').value}\nPreferred month: ${$('#cWhen').value||'Flexible'}\n\n${$('#cMsg').value.trim()||'Please send me a quote.'}`).slice(0,2000);
   $('#cOut').value=`Name: ${name}\nEmail: ${em}\nPhone/WhatsApp: ${ph}\nCountry: ${$('#cCountry').value}\n${msg}`;
+  {const body=$('#cOut').value.slice(0,1800);$('#cWa').href='https://wa.me/916366507370?text='+encodeURIComponent('Hello Tideveda, I would like a free quote.\n\n'+body);$('#cMail').href='mailto:hello@themangalore.in?subject='+encodeURIComponent('Free quote request: '+name)+'&body='+encodeURIComponent(body);}
   const fd=new FormData();
   fd.set('name',name);fd.set('email',em);fd.set('phone',ph);fd.set('company',$('#cCountry').value);fd.set('interest',sel.value);fd.set('message',msg);fd.set('website',$('#cHp').value);
   const btn=$('#cSend');btn.disabled=true;btn.textContent='Sending…';

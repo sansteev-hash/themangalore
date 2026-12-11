@@ -1,4 +1,4 @@
-# Security contact for www.themangalore.in (Tideveda).
+# Security contact for themangalore.in (Tideveda).
 # Please report security problems with this website here.
 Contact: mailto:hello@themangalore.in
 Expires: 2027-12-01T00:00:00.000Z

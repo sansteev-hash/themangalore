@@ -317,3 +317,12 @@
     transition: none !important;
   }
 }
+
+/* The base styles remove list bullets; articles need them back. */
+.tv-article ul,
+.tv-sources ul {
+  list-style: disc;
+}
+.tv-article ol {
+  list-style: decimal;
+}

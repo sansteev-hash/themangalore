@@ -1,6 +1,3 @@
-"use server";
-
-import type { ContactFormState } from "@/lib/contact/types";
 import { contactFields } from "@/lib/contact/types";
 import { saveLead } from "@/lib/data/submissions";
 import { buildLeadAlert } from "@/lib/email/lead-alert";
@@ -11,27 +8,35 @@ import { processFormSubmission } from "@/lib/forms/process-submission";
 import { createRateLimiter } from "@/lib/rate-limit";
 import { contactSchema, interestOptions } from "@/lib/validations/contact";
 
-// 5 messages per 10 minutes per visitor (per server instance).
+// 5 requests per 10 minutes per visitor (per server instance).
 const limiter = createRateLimiter({ limit: 5, windowMs: 10 * 60 * 1000 });
 
 /**
- * Server Action behind the contact form. It's a public endpoint, so every
- * input is validated on the server in processFormSubmission().
+ * Receives the free-quote form on the Tideveda page (public/index.html).
+ * It's a public endpoint, so every input is validated on the server in
+ * processFormSubmission(). Answers with the FormState as JSON.
  */
-export async function submitContactForm(
-  _previousState: ContactFormState,
-  formData: FormData,
-): Promise<ContactFormState> {
-  return processFormSubmission(formData, {
+export async function POST(request: Request) {
+  let formData: FormData;
+  try {
+    formData = await request.formData();
+  } catch {
+    return Response.json(
+      { status: "error", message: "Please send the form again." },
+      { status: 400 },
+    );
+  }
+
+  const state = await processFormSubmission(formData, {
     schema: contactSchema,
     fields: contactFields,
     enabled: isFormsEnabled(),
     clientKey: await getClientKey(),
     limiter,
     messages: {
-      disabled: "The contact form isn't available right now. Please email us.",
+      disabled: "The form isn't available right now. Please email us.",
       failure:
-        "Something went wrong sending your message. Please try again or email us.",
+        "Something went wrong sending your request. Please try again or email us.",
     },
     onValid: async (lead) => {
       // 1. Save first — if this fails, the visitor is asked to try again.
@@ -51,10 +56,12 @@ export async function submitContactForm(
         });
       } catch (error) {
         console.error(
-          "[contact] lead saved, alert email failed:",
+          "[enquiry] lead saved, alert email failed:",
           (error as Error).message,
         );
       }
     },
   });
+
+  return Response.json(state);
 }

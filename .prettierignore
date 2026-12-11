@@ -3,3 +3,6 @@ node_modules
 package-lock.json
 next-env.d.ts
 AGENTS.md
+
+# Hand-built static home page; keep its formatting as written.
+public/index.html

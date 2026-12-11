@@ -5,15 +5,15 @@ import { siteConfig } from "@/content/site-config";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: siteConfig.name,
-    short_name: "TheMangalore",
+    short_name: "Tideveda",
     description: siteConfig.description,
     start_url: "/",
     display: "standalone",
     background_color: "#ffffff",
-    theme_color: "#0b1424",
+    theme_color: "#062c43",
     icons: [
-      { src: "/icon/large", sizes: "512x512", type: "image/png" },
-      { src: "/apple-icon", sizes: "180x180", type: "image/png" },
+      { src: "/icon-512.png", sizes: "512x512", type: "image/png" },
+      { src: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
     ],
   };
 }

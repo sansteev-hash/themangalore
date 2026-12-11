@@ -1,13 +1,20 @@
 import { z } from "zod";
-import { services } from "@/content/services";
 import { contactLimits } from "@/lib/contact/types";
 
-/** Choices for "What are you interested in?" — services come from services.ts. */
+/** Treatments a visitor can ask about. Values are stored in the leads table. */
 export const interestOptions = [
-  ...services.map((s) => ({ value: s.slug, label: s.navTitle })),
-  { value: "training", label: "AI Training" },
-  { value: "products", label: "Our products / waitlist" },
-  { value: "other", label: "Something else" },
+  { value: "knee-replacement", label: "Knee replacement" },
+  { value: "hip-replacement", label: "Hip replacement" },
+  { value: "heart-bypass", label: "Heart bypass surgery" },
+  { value: "heart-valve", label: "Heart valve replacement" },
+  { value: "angioplasty", label: "Angioplasty with stent" },
+  { value: "spine-surgery", label: "Spine surgery" },
+  { value: "dental", label: "Dental implants or dental work" },
+  { value: "ivf", label: "IVF / fertility" },
+  { value: "health-checkup", label: "Health check-up" },
+  { value: "wellness", label: "Nature cure / Ayurveda programme" },
+  { value: "partnership", label: "Partnership enquiry" },
+  { value: "not-sure", label: "Not sure yet" },
 ];
 
 const interestValues = interestOptions.map((o) => o.value) as [
@@ -41,9 +48,10 @@ export const contactSchema = z.object({
       .regex(/^[+\d\s()-]+$/, "Please enter a valid phone number.")
       .optional(),
   ),
-  company: optionalText(contactLimits.company.max, "Company name"),
+  // Stored in the "company" column: holds the visitor's country.
+  company: optionalText(contactLimits.company.max, "Country"),
   interest: z.enum(interestValues, {
-    error: "Please choose what you're interested in.",
+    error: "Please choose the treatment you need.",
   }),
   message: z
     .string()

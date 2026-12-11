@@ -9,17 +9,17 @@ const singleLine = (value: string) => value.replace(/[\r\n]+/g, " ").trim();
  */
 export function buildLeadAlert(lead: ContactInput, interestLabel: string) {
   const subject = singleLine(
-    `New enquiry: ${interestLabel} — ${lead.name}`,
+    `New Tideveda enquiry: ${interestLabel} — ${lead.name}`,
   ).slice(0, 150);
 
   const text = [
-    `New enquiry from the TheMangalore.in contact form`,
+    `New enquiry from the Tideveda free-quote form`,
     ``,
     `Name:     ${lead.name}`,
     `Email:    ${lead.email}`,
     `Phone:    ${lead.phone ?? "—"}`,
-    `Company:  ${lead.company ?? "—"}`,
-    `Interest: ${interestLabel}`,
+    `Country:  ${lead.company ?? "—"}`,
+    `Treatment: ${interestLabel}`,
     ``,
     `Message:`,
     lead.message,

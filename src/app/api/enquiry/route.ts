@@ -39,26 +39,44 @@ export async function POST(request: Request) {
         "Something went wrong sending your request. Please try again or email us.",
     },
     onValid: async (lead) => {
-      // 1. Save first — if this fails, the visitor is asked to try again.
-      await saveLead(lead);
+      // The enquiry is delivered if it is saved OR emailed, so one broken
+      // service (database or email) never loses a lead. Only when both fail
+      // is the visitor asked to try again or use WhatsApp / email.
+      let saved = false;
+      let emailed = false;
 
-      // 2. Then alert the team. A failed email must not lose the lead,
-      //    which is already safely stored in Supabase.
-      if (!isEmailConfigured()) return;
       try {
-        const label =
-          interestOptions.find((o) => o.value === lead.interest)?.label ??
-          lead.interest;
-        await sendEmail({
-          to: process.env.LEAD_ALERT_TO!,
-          replyTo: lead.email,
-          ...buildLeadAlert(lead, label),
-        });
+        await saveLead(lead);
+        saved = true;
       } catch (error) {
+        console.error("[enquiry] save failed:", (error as Error).message);
+      }
+
+      if (isEmailConfigured()) {
+        try {
+          const label =
+            interestOptions.find((o) => o.value === lead.interest)?.label ??
+            lead.interest;
+          await sendEmail({
+            to: process.env.LEAD_ALERT_TO!,
+            replyTo: lead.email,
+            ...buildLeadAlert(lead, label),
+          });
+          emailed = true;
+        } catch (error) {
+          console.error(
+            "[enquiry] alert email failed:",
+            (error as Error).message,
+          );
+        }
+      } else {
         console.error(
-          "[enquiry] lead saved, alert email failed:",
-          (error as Error).message,
+          "[enquiry] email alert not configured (RESEND_API_KEY, LEAD_ALERT_TO)",
         );
+      }
+
+      if (!saved && !emailed) {
+        throw new Error("Enquiry could be neither saved nor emailed.");
       }
     },
   });

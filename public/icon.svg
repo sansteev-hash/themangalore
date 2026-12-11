@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<defs>
+ <clipPath id="ca"><circle cx="256" cy="256" r="236"/></clipPath>
+ <linearGradient id="suna" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6C667"/><stop offset="1" stop-color="#FF7A59"/></linearGradient>
+ <linearGradient id="skya" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#041E30"/><stop offset="1" stop-color="#0A4A63"/></linearGradient>
+</defs>
+<circle cx="256" cy="256" r="250" fill="none" stroke="#F6C667" stroke-width="8"/>
+<g clip-path="url(#ca)">
+ <rect width="512" height="512" fill="url(#skya)"/>
+ <circle cx="256" cy="292" r="118" fill="url(#suna)"/>
+ <path d="M256 352 C168 292 176 168 256 104 C336 168 344 292 256 352 Z" fill="#6CC070"/>
+ <path d="M256 340 L256 132" stroke="#2F7D3F" stroke-width="7" stroke-linecap="round"/>
+ <path d="M256 250 L214 208 M256 290 L298 248" stroke="#2F7D3F" stroke-width="6" stroke-linecap="round"/>
+ <path d="M0 336 Q64 306 128 336 T256 336 T384 336 T512 336 V512 H0 Z" fill="#19B3A6"/>
+ <path d="M0 384 Q64 356 128 384 T256 384 T384 384 T512 384 V512 H0 Z" fill="#0E8A94"/>
+ <path d="M0 432 Q64 406 128 432 T256 432 T384 432 T512 432 V512 H0 Z" fill="#0B5E73"/>
+</g></svg>

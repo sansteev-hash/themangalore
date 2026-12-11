@@ -6,3 +6,8 @@ AGENTS.md
 
 # Hand-built static home page; keep its formatting as written.
 public/index.html
+public/de/
+public/fr/
+public/it/
+public/es/
+public/nl/

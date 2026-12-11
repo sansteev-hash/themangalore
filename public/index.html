@@ -293,8 +293,12 @@ textarea{min-height:120px}
 .why .card b{font:700 30px/1 "Crimson Text",serif;color:var(--coral);display:block;margin-bottom:8px}
 .months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin:14px 0}
 .months div{text-align:center;font-size:13px}.months i{display:block;height:44px;border-radius:6px;margin-bottom:4px}
-.places{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
-.places .card{padding:20px}.places span{font-size:14px;color:var(--teal);font-weight:700}
+.places{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.places .card{padding:0;overflow:hidden}.places .card>div{padding:16px 20px 20px}.places svg{display:block;width:100%;height:auto;aspect-ratio:16/9}.places span{font-size:14px;color:var(--teal);font-weight:700}
+.cal{display:grid;gap:8px;margin:18px 0 8px}.cal .r{display:grid;grid-template-columns:minmax(0,150px) repeat(12,minmax(0,1fr));gap:3px;align-items:center}
+.cal .r b{font-size:14.5px}.cal .r i{height:22px;border-radius:5px;background:var(--line)}.cal .r i.on{background:var(--coral)}.cal .hd span{font-size:12.5px;text-align:center;color:var(--mute)}
+.fam{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}.fam .card b{display:block;font:700 26px/1.1 "Crimson Text",serif;color:var(--coral);margin-bottom:6px}
+.vid{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#062c43}.vid button{all:unset;cursor:pointer;display:block;width:100%;height:100%}.vid button:focus-visible{outline:3px solid var(--teal);outline-offset:-3px}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .map{display:grid;gap:10px}
 .map .row{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:12px;align-items:center}
 .map i{display:block;height:14px;border-radius:7px;background:var(--teal)}
@@ -326,6 +330,41 @@ textarea{min-height:120px}
  <h2>Places to enjoy while you recover</h2>
  <p class="lead">Your case manager plans gentle outings once your doctor says you're ready.</p>
  <div class="places" id="places"></div>
+ <p class="small" style="margin-top:12px">Illustrations of each place, not photographs.</p>
+</div></div>
+
+<div class="band soft" id="festivals"><div class="wrap">
+ <h2>Traditional sports and festivals by season</h2>
+ <p class="lead">Time your trip to catch coastal Karnataka's own spectacles. Your case manager can find the nearest event and plan a gentle visit.</p>
+ <div class="cal" id="cal" aria-label="Months when each event usually takes place"></div>
+ <p class="small">Usual months. Many dates follow the Hindu lunar calendar and change every year.</p>
+ <div class="grid" style="margin-top:22px">
+  <div class="card"><h3>Kambala buffalo races</h3><p>Pairs of buffaloes race through muddy paddy-field tracks, guided by sprinting jockeys. The season runs from about November to March and peaks in January, with races most weekends in villages around Mangaluru, Moodbidri and Udupi.</p></div>
+  <div class="card"><h3>Pili Vesha tiger dance</h3><p>Dancers painted as tigers leap to the beat of drums through the streets during Navaratri, and tiger-dance contests draw huge crowds. You'll also see it around Krishna Janmashtami.</p></div>
+  <div class="card"><h3>Mangaluru Dasara</h3><p>Ten nights of Navaratri, usually in September or October, end in a grand, illuminated procession of decorated idols through the city, with tableaux, music and tiger dancers.</p></div>
+  <div class="card"><h3>Yakshagana</h3><p>Night-long dance-drama of epic stories, with huge headdresses, painted faces and live music. Touring troupes perform in the dry season, from about November to May.</p></div>
+ </div>
+</div></div>
+
+<div class="band" id="famous"><div class="wrap">
+ <h2>What Mangaluru is famous for</h2>
+ <p class="lead">A port city of many languages, with its own food, crafts and history.</p>
+ <div class="fam">
+  <div class="card"><b>Ice cream capital</b><p>Mangaluru is often called India's ice cream capital. It is the birthplace of the Gadbad, a tall sundae of ice cream, fruit, jelly and nuts, and its parlours are busy all year round.</p></div>
+  <div class="card"><b>Mangalore tiles</b><p>The red clay roof tiles on heritage homes across India take their name from the city, where they were first made in India.</p></div>
+  <div class="card"><b>Cradle of Indian banking</b><p>Canara Bank (1906), Karnataka Bank (1924) and Vijaya Bank (1931) were founded in Mangaluru, and Corporation and Syndicate Bank nearby in Udupi.</p></div>
+  <div class="card"><b>Port, coffee and cashews</b><p>New Mangalore Port ships a large share of India's coffee and cashew exports. Cashew factories and coffee from the nearby hills are part of daily life.</p></div>
+  <div class="card"><b>Coastal cuisine</b><p>Neer dosa, Mangalorean fish curry, kori rotti, ghee roast, goli baje, Mangalore buns and Udupi vegetarian meals.</p></div>
+  <div class="card"><b>Many languages</b><p>Tulu, Konkani, Kannada and Beary are spoken side by side. The city's name comes from the Mangaladevi Temple.</p></div>
+ </div>
+ <div class="split" style="margin-top:32px;align-items:center">
+  <div><h3>Watch: ice cream in Mangaluru</h3><p>Find out why locals eat ice cream every day of the year. The video plays from YouTube when you press play.</p><p><a href="https://youtu.be/mv74KEWDBwk" target="_blank" rel="noopener">Open the video on YouTube</a></p></div>
+  <div class="vid" id="vid"><button id="vidBtn" type="button" aria-label="Play video: ice cream in Mangaluru">
+   <svg viewBox="0 0 320 180" aria-hidden="true"><defs><linearGradient id="vbg" x2="0" y2="1"><stop offset="0" stop-color="#0e8a94"/><stop offset="1" stop-color="#062c43"/></linearGradient></defs><rect width="320" height="180" fill="url(#vbg)"/><circle cx="60" cy="40" r="3" fill="#ffd98a"/><circle cx="270" cy="30" r="2" fill="#ffd98a"/><circle cx="250" cy="150" r="3" fill="#ffd98a"/>
+   <path d="M120 92h80l-12 70a8 8 0 0 1-8 6h-40a8 8 0 0 1-8-6Z" fill="#e8f7f7" opacity=".9"/><path d="M126 112h68M129 130h62M132 148h56" stroke="#ff7a59" stroke-width="7"/><circle cx="140" cy="84" r="20" fill="#f6c667"/><circle cx="180" cy="84" r="20" fill="#ff9ab0"/><circle cx="160" cy="66" r="20" fill="#fff6e8"/><circle cx="160" cy="44" r="7" fill="#e0565b"/><path d="M160 44q6-14 14-16" stroke="#2f7d3f" stroke-width="3" fill="none"/>
+   <circle cx="250" cy="90" r="26" fill="#fff" opacity=".95"/><path d="M242 76v28l24-14Z" fill="#d9532f"/></svg>
+  </button></div>
+ </div>
 </div></div>
 </section>
 
@@ -752,8 +791,29 @@ const hops=[['Beaches in the city',10],['Udupi',60],['Ujire and Dharmasthala',75
 $('#hops').innerHTML=hops.map(([n,km])=>`<div class="row"><span>${n}</span><div style="display:flex;gap:8px;align-items:center"><span style="flex:1;min-width:0"><i style="width:${km/140*100}%"></i></span><b style="font-size:14px;white-space:nowrap;flex:none">about ${km} km</b></div></div>`).join('');
 
 // Places
-const pl=[['Panambur Beach','Wide sandy beach and famous sunsets','Coast'],['Someshwara Beach','Rocky shoreline and a quiet temple','Coast'],['Tannirbhavi Beach','Calm beach reached by a short ferry or drive','Coast'],['Kadri Manjunath Temple','Historic hilltop temple in the city','Culture'],['St Aloysius Chapel','Painted chapel interiors, a city landmark','Culture'],['Pilikula Nisargadhama','Lake, gardens and heritage village','Nature'],['Udupi','Temple town and home of Udupi cuisine','Day trip'],['Malpe and St Mary\'s Island','Boat ride to unusual basalt rock formations','Day trip'],['Kudremukh','Green hills and cool air in the Western Ghats','Day trip']];
-$('#places').innerHTML=pl.map(([n,d,t])=>`<div class="card"><span>${t}</span><h3>${n}</h3><p style="margin:0">${d}</p></div>`).join('');
+const sky=(i,a,b)=>`<defs><linearGradient id="k${i}" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient><linearGradient id="w${i}" x2="0" y2="1"><stop offset="0" stop-color="#19b3a6"/><stop offset="1" stop-color="#0b5e73"/></linearGradient></defs><rect width="320" height="180" fill="url(#k${i})"/>`;
+const palm=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M0 0C-3-30-6-50-14-70" stroke="#3a2a1d" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-14-70c-22-4-40 6-50 22 15-9 32-13 50-22zM-14-70c-10-18-32-22-50-16 18 2 36 8 50 16zM-14-70c8-20 26-28 44-26-16 5-32 14-44 26zM-14-70c22-2 40 10 48 26-14-11-30-17-48-26z" fill="#1f4a3f"/></g>`;
+const sea=(i,y)=>`<rect y="${y}" width="320" height="${180-y}" fill="url(#w${i})"/><path d="M0 ${y+14}q20-6 40 0t40 0 40 0 40 0 40 0 40 0 40 0 40 0" stroke="#bff3ec" stroke-width="2" fill="none" opacity=".6"/>`;
+const scenes=[
+ i=>sky(i,'#2b5d7a','#ffcf8f')+`<circle cx="220" cy="104" r="26" fill="#ffd98a"/>`+sea(i,108)+`<path d="M0 150c60-14 140-16 200-6s90 4 120 0v36H0Z" fill="#f3d8a8"/>`+palm(290,158,.9)+`<g fill="#20323b"><circle cx="90" cy="140" r="3"/><rect x="88" y="143" width="4" height="9" rx="2"/><circle cx="100" cy="141" r="2.6"/><rect x="98.3" y="143.5" width="3.4" height="8" rx="1.7"/></g>`,
+ i=>sky(i,'#8fd3e0','#e8f7f7')+sea(i,104)+`<path d="M190 150l20-34 30-6 26 14 20-8 34 20v44H190Z" fill="#2b3a40"/><path d="M200 152l16-24 22-4 10 12z" fill="#41545b"/><rect x="236" y="96" width="22" height="16" fill="#f3e3c3"/><path d="M232 98l15-14 15 14z" fill="#c8553d"/><path d="M247 84v-14" stroke="#20323b" stroke-width="2"/><path d="M247 70l12 4-12 4z" fill="#ff7a59"/><path d="M0 160c50-10 110-10 170 0v20H0Z" fill="#f3d8a8"/>`,
+ i=>sky(i,'#9ed8e4','#f1fbfb')+`<path d="M0 92c40-10 90-14 140-6s100 6 180-4v20H0Z" fill="#3f7d5c"/>`+[30,60,95,240,275].map(x=>`<circle cx="${x}" cy="84" r="11" fill="#2f6b4f"/>`).join('')+sea(i,100)+`<g transform="translate(120 120)"><path d="M0 18h86l-10 14H10Z" fill="#20323b"/><rect x="18" y="2" width="46" height="16" fill="#fff6e8"/><rect x="24" y="6" width="8" height="7" fill="#19b3a6"/><rect x="38" y="6" width="8" height="7" fill="#19b3a6"/><rect x="52" y="6" width="8" height="7" fill="#19b3a6"/><path d="M14 2h54l-6-8H20z" fill="#d9532f"/></g>`,
+ i=>sky(i,'#bfe6ee','#fff3df')+`<path d="M0 130c70-40 160-50 320-20v70H0Z" fill="#5f9e5a"/><g transform="translate(130 56)"><rect x="6" y="58" width="58" height="34" fill="#efe1c4"/><path d="M0 60h70l-8-12H8z" fill="#b8553f"/><path d="M12 48h46l-7-10H19z" fill="#c8653f"/><path d="M22 38h26l-6-9H28z" fill="#d97a45"/><path d="M35 29v-10" stroke="#f6c667" stroke-width="3"/><rect x="28" y="70" width="14" height="22" rx="7" fill="#6b3f2a"/></g><path d="M150 148h30M146 156h38M142 164h46" stroke="#d9c7a0" stroke-width="5"/>`,
+ i=>sky(i,'#a8dbe6','#f4fbfb')+`<path d="M0 150h320v30H0z" fill="#6aa864"/><g transform="translate(120 40)"><rect x="10" y="40" width="70" height="72" fill="#f8f4ec"/><path d="M4 42h82L45 10z" fill="#e9dfcf"/><path d="M45 10V-6M37 0h16" stroke="#8a6d3b" stroke-width="3"/><path d="M33 112V80a12 12 0 0 1 24 0v32z" fill="#7a5233"/><circle cx="45" cy="56" r="8" fill="#19b3a6" opacity=".7"/><rect x="80" y="24" width="26" height="88" fill="#efe7da"/><path d="M78 26h30l-15-14z" fill="#c8653f"/><rect x="88" y="40" width="10" height="16" rx="5" fill="#9bb8c2"/></g>`+[40,70,250,285].map(x=>`<circle cx="${x}" cy="138" r="14" fill="#2f6b4f"/>`).join(''),
+ i=>sky(i,'#b9e3ea','#f3fbf7')+`<path d="M0 96c60-26 120-30 180-12s100 10 140-6v40H0Z" fill="#6f9f8a" opacity=".7"/><ellipse cx="160" cy="138" rx="120" ry="24" fill="url(#w${i})"/><path d="M0 120h40v60H0zM280 120h40v60h-40z" fill="#5f9e5a"/>`+[[30,112],[60,120],[262,114],[292,120]].map(([x,y])=>`<path d="M${x} ${y}v22" stroke="#3a2a1d" stroke-width="4"/><circle cx="${x}" cy="${y-6}" r="15" fill="#2f7d3f"/>`).join('')+`<path d="M0 170h320v10H0z" fill="#5f9e5a"/><path d="M130 140q10-6 20 0" stroke="#fff" stroke-width="2" fill="none"/>`,
+ i=>sky(i,'#ffd9a8','#fff4e2')+`<path d="M0 150h320v30H0z" fill="#d9c7a0"/><g transform="translate(40 70)"><rect x="0" y="34" width="110" height="46" fill="#f3e3c3"/><path d="M-10 38h130L55 0z" fill="#b8553f"/><rect x="45" y="50" width="20" height="30" fill="#6b3f2a"/></g><g transform="translate(200 40)"><rect x="10" y="88" width="70" height="22" fill="#7a4a2b"/><circle cx="22" cy="112" r="9" fill="#3a2a1d"/><circle cx="68" cy="112" r="9" fill="#3a2a1d"/><path d="M14 88h62l-6-16H20z" fill="#c8553d"/><path d="M22 72h46l-6-16H28z" fill="#e0565b"/><path d="M30 56h30l-6-16H36z" fill="#f6c667"/><path d="M38 40h14l-7-14z" fill="#ff7a59"/><path d="M45 26v-10" stroke="#3a2a1d" stroke-width="2"/><path d="M45 16l10 3-10 3z" fill="#e0565b"/></g>`,
+ i=>sky(i,'#7ccbd8','#e9f8f8')+sea(i,96)+`<path d="M120 136c20-28 70-34 110-20 20 8 30 14 34 20z" fill="#e8d3a6"/><g fill="#3d4a50" stroke="#26333a" stroke-width="1">${[0,1,2,3,4,5].map(k=>`<polygon points="${140+k*16},136 ${148+k*16},${120-k%2*6} ${156+k*16},136"/>`).join('')}</g>`+palm(232,124,.55)+palm(252,128,.45)+`<g transform="translate(40 130)"><path d="M0 10h44l-8 10H8z" fill="#c8553d"/><path d="M20 10V-14l14 20z" fill="#fff6e8"/></g>`,
+ i=>sky(i,'#cfe9ec','#f4fbf8')+`<path d="M0 110c40-30 80-40 120-22 30-30 70-50 110-30 30-14 60-10 90 6v116H0Z" fill="#7fb3a0"/><path d="M0 136c50-26 100-30 150-14 40-18 90-20 170 4v54H0Z" fill="#4f9e6a"/><path d="M0 160c60-16 120-18 180-8s100 4 140-2v30H0Z" fill="#2f7d4f"/><ellipse cx="110" cy="120" rx="60" ry="8" fill="#fff" opacity=".6"/><ellipse cx="240" cy="104" rx="50" ry="7" fill="#fff" opacity=".55"/>`];
+const pl=[['Panambur Beach','Wide sandy beach and famous sunsets','Coast'],['Someshwara Beach','Rocky shoreline and a small temple by the sea','Coast'],['Tannirbhavi Beach','Calm beach reached by a short ferry or drive','Coast'],['Kadri Manjunath Temple','Historic hilltop temple in the city','Culture'],['St Aloysius Chapel','Painted chapel interiors, a city landmark','Culture'],['Pilikula Nisargadhama','Lake, gardens and heritage village','Nature'],['Udupi','Temple town, temple chariots and Udupi cuisine','Day trip'],['Malpe and St Mary\'s Island','Boat ride to unusual basalt rock formations','Day trip'],['Kudremukh','Green hills and cool air in the Western Ghats','Day trip']];
+$('#places').innerHTML=pl.map(([n,d,t],i)=>`<div class="card"><svg viewBox="0 0 320 180" role="img" aria-label="Illustration of ${n}">${scenes[i](i)}</svg><div><span>${t}</span><h3>${n}</h3><p style="margin:0">${d}</p></div></div>`).join('');
+
+// Festival calendar
+const mos=['J','F','M','A','M','J','J','A','S','O','N','D'];
+const ev=[['Kambala races',[11,12,1,2,3]],['Pili Vesha tiger dance',[8,9,10]],['Mangaluru Dasara',[9,10]],['Yakshagana season',[11,12,1,2,3,4,5]]];
+$('#cal').innerHTML=`<div class="r hd"><span></span>${mos.map(m=>`<span>${m}</span>`).join('')}</div>`+ev.map(([n,m])=>`<div class="r"><b>${n}</b>${mos.map((x,k)=>`<i class="${m.includes(k+1)?'on':''}" title="${n}"></i>`).join('')}</div>`).join('');
+
+// Video: load YouTube only when the visitor presses play
+$('#vidBtn').addEventListener('click',()=>{const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/mv74KEWDBwk?autoplay=1';f.title='Ice cream in Mangaluru (YouTube video)';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;$('#vid').appendChild(f);$('#vidBtn').remove()});
 
 // Timeline
 const tl=[['Day 0','Send your reports','Fill in our form or WhatsApp your scans and reports. Our medical coordinator reviews them.'],['Within 48 h','Get quotes','You receive written quotes from 2–3 accredited hospitals and an all-in package estimate.'],['Week 1','Meet your surgeon','A video call with the surgeon answers your questions before you decide.'],['Weeks 2–4','Visa and booking','We send the hospital invitation letter, help with e-Medical visas and plan flights and stay.'],['Arrival','Welcome to Mangaluru','Airport pickup, local SIM, hotel check-in and a pre-surgery consultation.'],['Treatment','Your procedure','Your case manager visits every day and keeps your family updated.'],['Recovery','Heal in the hills','Once cleared, recover at a partner nature-cure or Ayurveda hospital, with optional beach days.'],['Home','Follow-up care','Records in English, a fit-to-fly letter, and video follow-ups at 2 weeks, 6 weeks and 3 months.']];

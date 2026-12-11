@@ -13,7 +13,8 @@ const oldPages: [string, string][] = [
 ];
 
 // Security headers for every response. The page uses inline styles and
-// scripts and Google Fonts, so those are the only outside sources allowed.
+// scripts, Google Fonts and one YouTube video, so those are the only outside
+// sources allowed.
 const isDev = process.env.NODE_ENV !== "production";
 const contentSecurityPolicy = [
   "default-src 'self'",
@@ -21,6 +22,8 @@ const contentSecurityPolicy = [
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' https://fonts.gstatic.com",
   "img-src 'self' data: blob:",
+  // The ice-cream video loads from YouTube's privacy-enhanced domain on click.
+  "frame-src https://www.youtube-nocookie.com",
   "connect-src 'self'",
   "frame-ancestors 'none'",
   "base-uri 'self'",

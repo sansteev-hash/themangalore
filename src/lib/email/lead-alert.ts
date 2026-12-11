@@ -8,8 +8,11 @@ const singleLine = (value: string) => value.replace(/[\r\n]+/g, " ").trim();
  * types can never inject HTML or links into the alert.
  */
 export function buildLeadAlert(lead: ContactInput, interestLabel: string) {
+  // The landing page (/free-quote) starts its message with "LEAD SCORE: HOT|WARM|COLD".
+  // The score comes from the visitor's own answers, so it is a triage hint, not proof.
+  const grade = /^LEAD SCORE: (HOT|WARM|COLD)\b/.exec(lead.message)?.[1];
   const subject = singleLine(
-    `New Tideveda enquiry: ${interestLabel} — ${lead.name}`,
+    `${grade ? `[${grade}] ` : ""}New Tideveda enquiry: ${interestLabel} — ${lead.name}`,
   ).slice(0, 150);
 
   const text = [

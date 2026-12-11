@@ -1,6 +1,6 @@
 # Tideveda on TheMangalore.in
 
-**Heal by the sea. Restore in the hills.** The website for Tideveda, a medical and wellness travel company in Mangaluru, India, served at www.themangalore.in.
+**Heal by the sea. Restore in the hills.** The website for Tideveda, a medical and wellness travel company in Mangaluru, India, served at themangalore.in.
 
 ## How the site is built
 
@@ -10,6 +10,8 @@
 - Language pages (`/de`, `/fr`, `/it`, `/es`, `/nl`) are built from `public/index.html` by `scripts/build-language-pages.mjs` before every `dev` and `build`. Don't edit the generated `public/<lang>/` folders.
 - SEO: page titles, descriptions, canonical and `hreflang` links, Open Graph images, JSON-LD (TravelAgency, WebSite, FAQPage), `sitemap.xml` with language alternates and `robots.txt`.
 - Security: strict headers (CSP, HSTS, X-Frame-Options and more) in `next.config.ts`, and `public/.well-known/security.txt` (update its `Expires` date before December 2027).
+- Blog: articles live in `src/content/blog/posts.ts` as plain data and are built as static pages at `/blog/<slug>`, with metadata, JSON-LD (BlogPosting, BreadcrumbList, FAQPage), an RSS feed at `/blog/rss.xml` and sitemap entries. To add an article, add an object to the top of `posts`; `npm run test` checks titles, descriptions and that every link works.
+- The main web address comes from `NEXT_PUBLIC_SITE_URL` (`https://themangalore.in`); `public/index.html` uses the same address in its canonical, hreflang and structured data.
 - To edit text, prices or packages, edit `public/index.html`.
 
 ## Tech stack

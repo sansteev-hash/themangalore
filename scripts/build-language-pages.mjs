@@ -4,7 +4,7 @@
 // `next build`; the generated files are git-ignored. Edit public/index.html.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
-const site = "https://www.themangalore.in";
+const site = "https://themangalore.in";
 const languages = [
   { code: "de", page: "deutsch", locale: "de_DE" },
   { code: "fr", page: "francais", locale: "fr_FR" },

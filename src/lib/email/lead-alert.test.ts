@@ -27,6 +27,27 @@ describe("buildLeadAlert", () => {
     expect(subject).not.toMatch(/[\r\n]/);
   });
 
+  it("puts the landing page's lead score at the start of the subject", () => {
+    const { subject } = buildLeadAlert(
+      {
+        ...lead,
+        message: "LEAD SCORE: HOT (9/11)\nTreatment: Knee replacement",
+      },
+      "Knee replacement",
+    );
+    expect(subject).toBe(
+      "[HOT] New Tideveda enquiry: Knee replacement — Asha Rao",
+    );
+  });
+
+  it("ignores a score that isn't at the start of the message", () => {
+    const { subject } = buildLeadAlert(
+      { ...lead, message: "Hello\nLEAD SCORE: HOT" },
+      "Knee replacement",
+    );
+    expect(subject.startsWith("New Tideveda enquiry")).toBe(true);
+  });
+
   it("keeps the subject to a reasonable length", () => {
     const { subject } = buildLeadAlert(
       { ...lead, name: "A".repeat(100) },

@@ -63,6 +63,9 @@ const nextConfig: NextConfig = {
     return [
       { source: "/", destination: "/index.html" },
       { source: "/:lang(de|fr|it|es|nl)", destination: "/:lang/index.html" },
+      // Ad landing page and its thank-you page (both noindex).
+      { source: "/free-quote", destination: "/lp/index.html" },
+      { source: "/thank-you", destination: "/lp/thank-you.html" },
     ];
   },
   async headers() {

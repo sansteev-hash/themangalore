@@ -1,10 +1,11 @@
+import { morePosts } from "./more-posts";
 import type { Post } from "./types";
 
 /**
  * Blog articles, newest first. Prices are indicative planning figures;
  * every statistic is linked to its source in `sources`.
  */
-export const posts: Post[] = [
+const launchPosts: Post[] = [
   {
     slug: "knee-replacement-cost-india",
     title: "Knee replacement in India: 2026 costs, recovery and planning guide",
@@ -66,7 +67,7 @@ export const posts: Post[] = [
       { type: "h2", text: "How long should you plan to stay?" },
       {
         type: "p",
-        text: "Most patients plan about three weeks in India for one knee. The surgeon has the final say on when you can fly.",
+        text: "Plan at least three weeks in India for one knee, and be ready to stay longer. Long flights after joint surgery raise the risk of blood clots: some NHS hospitals advise waiting up to three months after a hip or knee replacement before any journey over four hours. Your surgeon decides when you can fly, and what blood-clot prevention you need. Read our guide to [flying after surgery](/blog/flying-after-surgery-blood-clots).",
       },
       {
         type: "ol",
@@ -74,7 +75,7 @@ export const posts: Post[] = [
           "Days 1–2: arrival, tests and a consultation with your surgeon.",
           "Day 3: surgery. Most patients start walking with support the next day.",
           "Days 4–8: hospital stay with daily physiotherapy.",
-          "Days 9–21: recovery near the hospital, or at a nature-cure centre once your surgeon clears you, with physiotherapy every day and a final check-up before you fly.",
+          "Days 9–21 and beyond: recovery near the hospital, or at a nature-cure centre once your surgeon clears you, with physiotherapy every day and a final check-up before you fly.",
         ],
       },
       { type: "h2", text: "Choosing a safe hospital and surgeon" },
@@ -108,7 +109,7 @@ export const posts: Post[] = [
       },
       {
         q: "When can I fly home after a knee replacement?",
-        a: "Most patients fly home about two to three weeks after surgery, once the surgeon has checked the wound and their walking. Your surgeon will advise on blood-clot prevention for the flight.",
+        a: "It depends on your risk of blood clots, so your surgeon decides. Guidance varies: some UK hospitals advise avoiding flights over four hours for up to three months after a hip or knee replacement. Many travellers stay longer in India or follow a blood-clot prevention plan agreed with their surgeon.",
       },
     ],
     sources: [
@@ -120,6 +121,10 @@ export const posts: Post[] = [
       {
         title: "CashPay Health: India destination guide",
         url: "https://cashpay-health-directory.vercel.app/destinations/india",
+      },
+      {
+        title: "Royal Orthopaedic Hospital NHS: travel, surgery and DVT",
+        url: "https://roh.nhs.uk/services-information/other-info/before-surgery/travel-surgery-and-dvt",
       },
     ],
   },
@@ -556,5 +561,8 @@ export const posts: Post[] = [
     ],
   },
 ];
+
+/** All articles, newest first. */
+export const posts: Post[] = [...morePosts, ...launchPosts];
 
 export const getPost = (slug: string) => posts.find((p) => p.slug === slug);

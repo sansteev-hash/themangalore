@@ -8,6 +8,153 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "weight-loss-surgery-abroad-safety-aftercare",
+    title: "Weight-loss surgery abroad: safety, aftercare and questions to ask",
+    description:
+      "Thinking of bariatric surgery abroad? What the evidence says about complications, how long to stay, who handles follow-up and how to check a centre.",
+    keywords: [
+      "weight loss surgery abroad",
+      "bariatric surgery India safety",
+      "gastric sleeve abroad aftercare",
+      "gastric bypass abroad risks",
+    ],
+    category: "Travel",
+    published: "2026-12-12",
+    updated: "2026-12-12",
+    readingMinutes: 5,
+    summary:
+      "Weight-loss surgery can change lives, but it needs years of follow-up. Here is what the research shows about problems after surgery abroad, and how to plan so you are not left alone afterwards.",
+    body: [
+      {
+        type: "p",
+        text: "Weight-loss (bariatric) surgery is one of the operations people most often travel for. It can work well. But it is not a one-off fix. It changes how you eat and absorb food for the rest of your life, so the care after surgery matters as much as the operation itself.",
+      },
+      { type: "h2", text: "The main types of surgery" },
+      {
+        type: "ul",
+        items: [
+          "Sleeve gastrectomy: about 80% of the stomach is removed, leaving a narrow tube.",
+          "Gastric bypass: a small pouch is made at the top of the stomach and joined to the lower small intestine.",
+          "Gastric band: an adjustable band is placed around the top of the stomach. It needs regular adjustments later.",
+          "Gastric balloon and endoscopic sleeve gastroplasty: less invasive options done through the mouth, without cuts.",
+        ],
+      },
+      {
+        type: "p",
+        text: "In the UK, the NHS usually considers surgery at a BMI of 40 or more, or 35 to 40 with a condition such as diabetes or high blood pressure. It may be considered at a lower BMI for people of South Asian, Middle Eastern, Black and some other backgrounds. A European expert guideline says no one should have this surgery abroad with a BMI under 30.",
+      },
+      { type: "h2", text: "What the evidence says about risks" },
+      {
+        type: "p",
+        text: "A review published in February 2026 by Health Technology Wales looked at 655 patients treated by the NHS for problems after elective surgery abroad. Of these, 385 had had weight-loss surgery. At least 53% of the whole group had severe complications. After weight-loss surgery, the average NHS hospital stay for these problems was about 17 days. Most of the cases followed surgery in Turkey, and the review is based on reported cases, not on all patients who travel.",
+      },
+      {
+        type: "p",
+        text: "The CDC says infection is the most common complication after surgery abroad. Blood clots and wounds opening up are also risks. Accreditation helps, but the CDC notes it does not guarantee a good outcome.",
+      },
+      { type: "h2", text: "Who looks after you once you are home?" },
+      {
+        type: "p",
+        text: "This is the question many patients skip. Expert bodies recommend two years of specialist follow-up after weight-loss surgery, given by the unit that did the operation. The NHS says follow-up continues for life, usually at a weight-loss clinic for at least two years and then a yearly GP check.",
+      },
+      {
+        type: "p",
+        text: "If you pay privately abroad, do not assume your home health service will take over. One NHS area in England, for example, says it does not routinely fund aftercare for self-funded bariatric surgery. Emergencies are still treated. Rules differ by area, so speak to your GP before you book.",
+      },
+      { type: "h2", text: "How long to stay" },
+      {
+        type: "ul",
+        items: [
+          "A European guideline advises staying at least five days after weight-loss surgery abroad before travelling home.",
+          "The CDC's general advice is not to fly for 10 days after chest or abdominal surgery.",
+          "Your surgeon decides when you are fit to fly. If you have a complication, it should be sorted out before you leave.",
+        ],
+      },
+      { type: "h2", text: "Questions to ask before you book" },
+      {
+        type: "ol",
+        items: [
+          "Is the hospital accredited, for example by NABH or JCI? See our guide to [NABH and JCI accreditation](/blog/nabh-vs-jci-accreditation).",
+          "Will a full team assess me first, including a dietitian and, where needed, an endoscopy?",
+          "Is the procedure a recognised, standard one, rather than an experimental technique?",
+          "Who provides my follow-up for two years, and how? Is it included in the price?",
+          "Will I get all my records and operation notes in English, and will the surgeon write to my doctor at home?",
+          "How will my usual medicines need to change? Some drugs are absorbed differently after surgery.",
+          "What happens, and who pays, if I have a complication after I fly home?",
+        ],
+      },
+      {
+        type: "p",
+        text: "Be wary of special offers and big discounts. The European guideline says these can be a warning sign about quality. A clear, written quote with the follow-up spelled out is worth more than the lowest price.",
+      },
+      { type: "h2", text: "Quality standards in India" },
+      {
+        type: "p",
+        text: "India recorded over 5.06 lakh (about 506,000) foreign arrivals for medical purposes in 2025, according to the Ministry of Tourism. On 3 December 2026 the reconstituted National Medical and Wellness Tourism Promotion Board held its first meeting. The minister stressed quality assurance, professional standards and a code of ethics. These are aims, not new rules, so it is still up to you to check each hospital.",
+      },
+      {
+        type: "p",
+        text: "Read more on [medical tourism risks and how to reduce them](/blog/medical-tourism-risks-how-to-reduce). If you would like a written plan that sets out aftercare before you decide, you can [ask us for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Weight-loss surgery is not right for everyone. Talk to your own doctor before deciding, keep taking any prescribed medicines unless your doctor changes them, and follow your surgeon's advice on when to fly.",
+      },
+    ],
+    faq: [
+      {
+        q: "How long should I stay in India after weight-loss surgery?",
+        a: "A European guideline advises at least five days before travelling home, and the CDC's general advice is not to fly for 10 days after abdominal surgery. Your surgeon makes the final decision.",
+      },
+      {
+        q: "Will the NHS look after me if I have surgery abroad?",
+        a: "Emergencies are treated, but routine aftercare for self-funded surgery is often not funded and rules vary by area. Agree two years of follow-up with the hospital that operates, and talk to your GP before you go.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "Cardiff University: NHS faces high costs from patients seeking elective surgery abroad (Feb 2026)",
+        url: "https://www.cardiff.ac.uk/news/view/3021172-nhs-faces-high-costs-from-patients-seeking-elective-surgery-abroad",
+      },
+      {
+        title:
+          "King's College London: Weight loss surgery tourism sparks warning from academics",
+        url: "https://www.kcl.ac.uk/news/weight-loss-surgery-tourism-sparks-warning-academics",
+      },
+      {
+        title: "CDC Yellow Book 2026: Medical tourism",
+        url: "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html",
+      },
+      {
+        title:
+          "NHS Leicester, Leicestershire and Rutland: Post-operative support for self-funded bariatric surgery",
+        url: "https://leicesterleicestershireandrutland.icb.nhs.uk/llr-policy-for-post-operative-support-for-self-funded-bariatric-surgery/",
+      },
+      {
+        title: "NHS: What is weight loss surgery?",
+        url: "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/what-is-weight-loss-surgery/",
+      },
+      {
+        title: "NHS: Weight loss surgery, how it's done",
+        url: "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/how-its-done/",
+      },
+      {
+        title: "NHS: Weight loss surgery, why it's done",
+        url: "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/why-its-done/",
+      },
+      {
+        title: "NHS: Recovering from weight loss surgery",
+        url: "https://www.nhs.uk/tests-and-treatments/weight-loss-surgery/recovering/",
+      },
+      {
+        title:
+          "PIB: First meeting of reconstituted National Medical and Wellness Tourism Promotion Board (Dec 2026)",
+        url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2345340",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

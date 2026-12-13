@@ -8,6 +8,118 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "booking-flights-medical-travel-clearance",
+    title:
+      "Booking flights for treatment in India: medical clearance, oxygen and flexible fares",
+    description:
+      "How to book flights for medical travel: when airlines need a MEDIF medical clearance, how to arrange oxygen and assistance, and why flexible fares matter.",
+    keywords: [
+      "flying for medical treatment abroad",
+      "airline medical clearance MEDIF",
+      "medical tourism flights",
+      "flexible flight tickets medical travel",
+    ],
+    category: "Travel",
+    published: "2026-12-13",
+    updated: "2026-12-13",
+    readingMinutes: 5,
+    summary:
+      "Flights are easy to overlook when you plan treatment abroad. Here is when an airline needs medical clearance, how to ask for oxygen or a wheelchair, and why a ticket you can change is worth paying for.",
+    body: [
+      {
+        type: "p",
+        text: "Most medical travellers think hard about the hospital and the surgeon, then book flights like a holiday. That can cause trouble. Your return date often depends on how you heal, and some airlines need a doctor's form before they will let you board after surgery.",
+      },
+      {
+        type: "p",
+        text: "Airlines are starting to notice this group of passengers. In September 2026, Emirates signed an agreement with the Medical Tourism Association to develop travel options for medical and wellness travellers. In early December 2026 the two announced that patients who confirm treatment through the association's booking platform can get promotional fares for themselves and one companion, plus free date changes and cancellations, subject to fare rules. No discount size was published. Offers like this may help, but the planning steps below apply whichever airline you use.",
+      },
+      { type: "h2", text: "Why the cabin matters" },
+      {
+        type: "p",
+        text: "Aircraft cabins are pressurised, but not to sea level. US rules allow cabin pressure equal to an altitude of up to about 2,440 m (8,000 ft), according to the CDC. At that height there is less oxygen in each breath. Most healthy people do not notice. After an operation, or with heart or lung disease, it can matter.",
+      },
+      {
+        type: "p",
+        text: "The CDC says people who have had recent surgery, especially on the abdomen, chest, heart or eyes, should talk to their doctor before flying. It also lists heart disease, lung disease, diabetes, seizures, stroke and past blood clots as conditions to get stable before a trip.",
+      },
+      { type: "h2", text: "When you need medical clearance" },
+      {
+        type: "p",
+        text: "Many airlines ask for medical clearance after a recent hospital stay, injury or surgery. The usual tool is the MEDIF (medical information form). You fill in the first part. Your treating doctor fills in the second part, with details of your condition, your medicines and how well you can move. The UK Civil Aviation Authority notes that most airlines can process this form, and that the airline makes the final decision.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Outbound flight: if you have a serious condition, ask your home doctor whether you need clearance to fly to India.",
+          "Return flight: your surgeon in India usually completes the MEDIF, so ask for it before discharge.",
+          "Apply early. Each airline sets its own deadline, so check its medical or special assistance page when you book.",
+        ],
+      },
+      { type: "h2", text: "Oxygen, wheelchairs and seating" },
+      {
+        type: "ul",
+        items: [
+          "Oxygen: if you need oxygen in flight, the CDC advises telling the airline at least 72 hours before departure. Not every aircraft carries it, and you must arrange your own oxygen on the ground and during layovers.",
+          "Wheelchair help: request it when you book, for every airport on the route, including transit airports.",
+          "Seats: an aisle seat makes it easier to stand up and walk around. See our guide to [flying after surgery](/blog/flying-after-surgery-blood-clots).",
+          "Medicines and papers: keep medicines, prescriptions and your discharge summary in your hand luggage.",
+        ],
+      },
+      { type: "h2", text: "Book a ticket you can change" },
+      {
+        type: "p",
+        text: "Recovery does not follow a timetable. Your surgeon decides when you are fit to fly, and that may be later than you planned. A cheap fixed ticket can turn out expensive if you need to rebook. When you compare fares, look at the change and cancellation rules, not only the price. Check whether your travel insurance covers a delayed return; our [insurance guide](/blog/medical-tourism-insurance) explains what to ask.",
+      },
+      {
+        type: "p",
+        text: "Bring a companion if you can, and book their ticket on the same flexible terms. Our guide to the [e-Medical Attendant visa](/blog/e-medical-attendant-visa-companions) explains their visa.",
+      },
+      {
+        type: "p",
+        text: "Tideveda can help plan your route to Mangaluru and time it around your treatment. [Ask for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Your surgeon and your own doctor decide when it is safe for you to fly. Airline rules vary, so always confirm them with your airline before booking.",
+      },
+    ],
+    faq: [
+      {
+        q: "What is a MEDIF?",
+        a: "A medical information form that airlines use to decide whether a passenger with a medical condition can fly safely. You complete one part and your doctor completes the other.",
+      },
+      {
+        q: "How long after surgery can I fly home?",
+        a: "It depends on the operation and how you recover. Your surgeon decides, and the airline may also ask for medical clearance.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "Medical Tourism Association and Emirates launch medical travel booking (December 2026)",
+        url: "https://www.thailand-business-news.com/pr-news/medical-tourism-association-and-emirates-launch-global-medical-travel-booking-on-better-by-mta",
+      },
+      {
+        title:
+          "Emirates: Strategic partnership with the Medical Tourism Association (September 2026)",
+        url: "https://www.emirates.com/media-centre/emirates-signs-strategic-partnership-with-medical-tourism-association-mta-with-the-aim-of-expanding-its-presence-in-high-value-travel-segments/",
+      },
+      {
+        title: "CDC Yellow Book: Air travel",
+        url: "https://www.cdc.gov/yellow-book/hcp/travel-air-sea/air-travel.html",
+      },
+      {
+        title: "UK Civil Aviation Authority: Assessing fitness to fly",
+        url: "https://www.caa.co.uk/air-passengers/about-your-trip/health-and-medical/guidance-for-health-professionals/assessing-fitness-to-fly/",
+      },
+      {
+        title: "Finnair: What is a medical clearance and when do I need one?",
+        url: "https://www.finnair.com/us-en/frequently-asked-questions/special-assistance-and-health/what-is-a-medical-clearance-and-when-do-i-need-one--1905852",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

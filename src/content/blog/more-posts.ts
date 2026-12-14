@@ -8,6 +8,127 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "booking-flights-medical-travel-india",
+    title:
+      "Booking flights for treatment in India: flexible fares, medical clearance and companions",
+    description:
+      "How to book flights for a medical trip to India: flexible tickets, when an airline needs a medical clearance (MEDIF), and travelling with a companion.",
+    keywords: [
+      "flights for medical treatment abroad",
+      "medical clearance MEDIF airline",
+      "flexible flights medical tourism",
+      "Emirates medical tourism fares",
+    ],
+    category: "Travel",
+    published: "2026-12-14",
+    updated: "2026-12-14",
+    readingMinutes: 5,
+    summary:
+      "Treatment dates move, and the flight home depends on your recovery. Here is how to choose flexible tickets, when your airline will ask for a medical clearance, and what changed with airline fares for medical travellers in December 2026.",
+    body: [
+      {
+        type: "p",
+        text: "For most patients, the flight is the part of a medical trip they think about least. Yet it is often the part that goes wrong. Surgery can be moved by a day or two. Recovery can take longer than planned. A cheap ticket that cannot be changed may end up costing more than a flexible one.",
+      },
+      { type: "h2", text: "What's new: airline fares for medical travellers" },
+      {
+        type: "p",
+        text: "On 2 December 2026, Emirates began offering promotional fares and extra booking flexibility to some medical travellers, through a partnership with the Medical Tourism Association. According to industry reports, the offer is open to patients who confirm eligible treatment through the association's online marketplace, plus one travelling companion. Date changes and cancellations are allowed only under each fare's own rules, and fare differences may still apply. It does not cover every Emirates ticket or treatment booked independently.",
+      },
+      {
+        type: "p",
+        text: "The wider point is useful for everyone: airlines are starting to treat medical travel as its own kind of trip. Whichever airline you use, read the fare rules before you pay.",
+      },
+      { type: "h2", text: "Choose a ticket you can change" },
+      {
+        type: "ul",
+        items: [
+          "Book the outbound flight once your treatment date is confirmed in writing, not before.",
+          "Prefer a fare that allows date changes. Check whether you pay a change fee, the fare difference, or both.",
+          "Do not lock in the return date too early. Your surgeon decides when you are fit to fly, and that may be later than you hoped.",
+          "Keep the fare rules and booking reference with your medical papers, so a companion can change the booking for you if needed.",
+        ],
+      },
+      { type: "h2", text: "When the airline needs a medical clearance" },
+      {
+        type: "p",
+        text: "Airlines may ask for a medical clearance before you fly after recent surgery, a hospital stay or a serious illness. This is usually done with a medical information form, often called a MEDIF. You fill in the first part. Your treating doctor fills in the second part. The airline, not your doctor, makes the final decision.",
+      },
+      {
+        type: "p",
+        text: "European airlines' published rules show the kinds of cases that need advance contact: flying after major surgery or a hospital admission, needing oxygen or another medical device on board, or travelling lying down. Some airlines also suggest carrying a doctor's letter if you have an artificial joint or a pacemaker, because of airport security checks in some countries.",
+      },
+      {
+        type: "p",
+        text: "The UK Civil Aviation Authority says airlines mainly need to know three things: your condition and how stable it is, the medicines you take, and how well you can move. The more detail you give in advance, the easier the decision. Cabin crew are not trained to give medication, and airlines cannot provide nursing care. If you need that help, plan for a companion.",
+      },
+      { type: "h2", text: "Travelling with a companion" },
+      {
+        type: "p",
+        text: "A companion can carry bags, handle the airport and speak for you if you are tired. In India they need their own visa; see our guide to the [e-Medical Attendant visa](/blog/e-medical-attendant-visa-companions). Book their seat on the same booking where possible, so changes apply to both of you.",
+      },
+      { type: "h2", text: "A simple flight checklist" },
+      {
+        type: "ol",
+        items: [
+          "Get your treatment date confirmed in writing.",
+          "Book a changeable outbound ticket for you and your companion.",
+          "Ask your surgeon how long you are likely to stay, and leave room for delay.",
+          "Before the return, ask your doctor in India whether you need a MEDIF, and send it to the airline early.",
+          "Request wheelchair help or extra legroom when you book or change your flight.",
+          "Carry your discharge summary, medicine list and doctor's letter in your hand luggage.",
+        ],
+      },
+      {
+        type: "p",
+        text: "For blood-clot risk and waiting times after different operations, read [flying after surgery](/blog/flying-after-surgery-blood-clots). If you would like us to plan the dates around your treatment, ask for a [free quote](/#contact).",
+      },
+      { type: "h2", text: "Why this matters more now" },
+      {
+        type: "p",
+        text: "India's government says more than 5.06 lakh (about 506,000) foreign visitors came to India for medical reasons in 2025. In December 2026 it held the first meeting of its reconstituted National Medical and Wellness Tourism Promotion Board, where visa facilitation and insurance were on the agenda. As more patients travel, planning the journey carefully matters as much as choosing the hospital.",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Your surgeon decides when it is safe for you to fly, and your airline makes the final decision on medical clearance. Airline offers and fare rules change, so check the current terms before you book.",
+      },
+    ],
+    faq: [
+      {
+        q: "Do I need a medical certificate to fly home after surgery in India?",
+        a: "Often, yes. Many airlines ask for a medical clearance form (MEDIF) after recent surgery or a hospital stay. Your doctor completes part of it, and the airline decides.",
+      },
+      {
+        q: "Should I book a return ticket before treatment?",
+        a: "Only if it can be changed. Your recovery decides when you can fly, so a flexible return or a later booking is safer.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "Rus Tourism News: Emirates launches flight discounts and flexible tickets for medical tourists (3 Dec 2026)",
+        url: "https://www.rustourismnews.com/2026/12/03/emirates-launches-special-flight-discounts-and-flexible-tickets-for-medical-tourists/",
+      },
+      {
+        title:
+          "DD India: First meeting of the reconstituted National Medical and Wellness Tourism Promotion Board (3 Dec 2026)",
+        url: "https://ddindia.co.in/2026/12/gajendra-singh-shekhawat-chairs-first-meeting-of-reconstituted-national-medical-and-wellness-tourism-promotion-board/",
+      },
+      {
+        title: "UK Civil Aviation Authority: Assessing fitness to fly",
+        url: "https://www.caa.co.uk/passengers/before-you-fly/am-i-fit-to-fly/guidance-for-health-professionals/assessing-fitness-to-fly",
+      },
+      {
+        title: "Finnair: What is a medical clearance and when do I need one?",
+        url: "https://www.finnair.com/au-en/frequently-asked-questions/health-and-medical-issues/what-is-a-medical-clearance-and-when-do-i-need-one--1859584",
+      },
+      {
+        title: "Austrian Airlines: Medical clearance",
+        url: "https://austrian.com/at/en/medical-clearance",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

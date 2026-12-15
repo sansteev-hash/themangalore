@@ -8,6 +8,161 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "cosmetic-surgery-abroad-safety-india",
+    title: "Cosmetic surgery abroad: safety checks before you travel to India",
+    description:
+      "Thinking of cosmetic surgery in India? What a 2026 CDC review found, how to check your surgeon, when you may be able to fly, and which symptoms need a doctor.",
+    keywords: [
+      "cosmetic surgery abroad safety",
+      "cosmetic surgery in India",
+      "plastic surgery abroad risks",
+      "flying after liposuction or tummy tuck",
+    ],
+    category: "Travel",
+    published: "2026-12-15",
+    updated: "2026-12-15",
+    readingMinutes: 4,
+    summary:
+      "US health officials reviewed a decade of problems after travel for cosmetic surgery, and infection stood out. Here is what they found, and the checks to make before you book.",
+    body: [
+      {
+        type: "p",
+        text: "Cosmetic surgery is real surgery. It carries risks wherever you have it, and travel adds a few more. Careful checks before you pay can lower many of them.",
+      },
+      { type: "h2", text: "What the 2026 CDC review found" },
+      {
+        type: "p",
+        text: "In June 2026, the US Centers for Disease Control and Prevention (CDC) published a review of requests for its help between 2014 and 2024. It found 21 consultations about harm after travel for cosmetic procedures, involving about 145 patients. Seventeen concerned travel to another country and four concerned travel within the US.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Infection after surgery featured in 20 of the 21 consultations.",
+          "Twelve involved suspected or confirmed nontuberculous mycobacteria, germs that routine lab tests can miss.",
+          "Four included patient deaths.",
+          "Liposuction and tummy tucks were the procedures reported most often.",
+        ],
+      },
+      {
+        type: "p",
+        text: "These figures do not tell you how likely a problem is. Nobody knows how many people travel for cosmetic surgery, and the review covers only cases where health departments asked the CDC for help. It does not mention India, but that is not proof that India is safer. The lesson applies everywhere: ask how a clinic prevents infection.",
+      },
+      { type: "h2", text: "Check the surgeon and the facility" },
+      {
+        type: "ol",
+        items: [
+          "Look up the registration. India's National Medical Commission has an online register, searchable by name, registration number and state medical council. The data is still being updated, so ask the surgeon for their number too.",
+          "Ask about training. Commission guidance reported in 2022 says aesthetic procedures should be done only by registered doctors trained in them as part of their formal studies.",
+          "Confirm who will operate. The same guidance treats swapping surgeons without telling the patient as malpractice.",
+          "Ask about emergencies. Who gives the anaesthetic? Where would you go if you needed intensive care?",
+          "Ask about infection control, including how instruments are sterilised.",
+          "Check accreditation. It is a useful sign, not a guarantee. Our guide to [NABH and JCI](/blog/nabh-vs-jci-accreditation) explains the difference.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Speak to the operating surgeon yourself, not only to a sales team or a facilitator. A [video consultation](/blog/video-consultation-before-medical-travel) is a good start. The NHS advises two consultations with your surgeon before any operation.",
+      },
+      { type: "h2", text: "Do not plan it as a holiday" },
+      {
+        type: "p",
+        text: "The NHS warns against packages that sell surgery as part of a holiday. After an operation you need rest, not sightseeing, sunbathing, swimming or alcohol. Ask your surgeon whether any sightseeing beforehand is sensible.",
+      },
+      { type: "h2", text: "When can you fly home?" },
+      {
+        type: "p",
+        text: "Flying and major surgery both raise the risk of blood clots. Use these figures for planning, not as permission to fly.",
+      },
+      {
+        type: "table",
+        caption: "NHS guidance on the minimum wait before flying",
+        head: ["Procedure", "Wait before flying"],
+        rows: [
+          ["Breast surgery or liposuction", "5–7 days"],
+          ["Facial procedures or tummy tuck", "7–10 days"],
+        ],
+      },
+      {
+        type: "p",
+        text: "CDC travel advice is more cautious for major operations and suggests delaying flights for 10–14 days. Your surgeon should decide your date, based on your operation, your health and your healing. Choose a ticket you can change, and read more about [flying after surgery](/blog/flying-after-surgery-blood-clots).",
+      },
+      { type: "h2", text: "Plan your aftercare before you leave" },
+      {
+        type: "ul",
+        items: [
+          "Ask your own doctor, before you book, whether surgery is suitable and who could see you afterwards.",
+          "Get a written plan that says who pays for complications, extra nights or corrective surgery.",
+          "Check your insurance. Ordinary travel policies do not normally cover problems from planned surgery.",
+          "Take home copies of your operation notes, medicines list, test results and any implant details.",
+        ],
+      },
+      { type: "h2", text: "Symptoms to act on" },
+      {
+        type: "p",
+        text: "Some infections appear weeks later. In a separate CDC investigation, reported in November 2026, at least five US residents became infected after facelifts in Mexico. Symptoms began a median of 33 days after surgery, when many travellers would already be home.",
+      },
+      {
+        type: "p",
+        text: "See a doctor promptly if a wound becomes red, hard or lumpy, leaks fluid or opens up. Say that you had surgery abroad, and where. Chest pain, sudden breathlessness or a painful, swollen leg could mean a blood clot. Call the local emergency number straight away.",
+      },
+      {
+        type: "p",
+        text: "If you are comparing options in India, you can [ask us for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Ask your own doctor and your surgeon about your risks, your medicines and when you can travel. Do not stop any prescribed medicine unless they tell you to.",
+      },
+    ],
+    faq: [
+      {
+        q: "Does accreditation guarantee safe cosmetic surgery?",
+        a: "No. Accreditation shows that a facility has been assessed against set standards, but it cannot guarantee a good result. Check the surgeon, the infection control and the aftercare plan as well.",
+      },
+      {
+        q: "How soon can I fly after a tummy tuck?",
+        a: "NHS guidance says to wait 7–10 days, and CDC advice for major surgery suggests 10–14 days. Your own surgeon should decide when you are fit to fly.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "CDC: Adverse outcomes linked to travel-related cosmetic procedures (June 2026)",
+        url: "https://www.cdc.gov/media/releases/2026/cdc-highlights-adverse-outcomes-linked-to-travel-related-cosmetic-procedures.html",
+      },
+      {
+        title:
+          "Emerging Infectious Diseases: Travel-related cosmetic procedures among US residents, 2014–2024",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13245224/",
+      },
+      {
+        title:
+          "Healio: Five Americans contract infections after cosmetic procedures abroad (November 2026)",
+        url: "https://www.healio.com/news/dermatology/20261104/five-americans-contract-bacterial-infections-after-cosmetic-procedures-abroad",
+      },
+      {
+        title: "NHS: Cosmetic surgery abroad",
+        url: "https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/advice/cosmetic-surgery-abroad/",
+      },
+      {
+        title: "CDC Travelers' Health: Medical tourism",
+        url: "https://wwwnc.cdc.gov/travel/page/medical-tourism",
+      },
+      {
+        title: "National Medical Commission: Indian Medical Register",
+        url: "https://www.nmc.org.in/information-desk/indian-medical-register",
+      },
+      {
+        title: "Udayavani (PTI): NMC guidelines on aesthetic surgery (2022)",
+        url: "https://udayavani.com/?p=1356891",
+      },
+      {
+        title: "CDC: About venous thromboembolism (blood clots)",
+        url: "https://www.cdc.gov/blood-clots/about/",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

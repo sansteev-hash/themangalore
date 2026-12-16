@@ -8,6 +8,166 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "antibiotic-resistance-surgery-abroad-india",
+    title:
+      "Antibiotic resistance and surgery in India: what patients should ask",
+    description:
+      "Resistant infections are a real risk of hospital care abroad. What India's latest data shows, what to ask your hospital, and what to tell doctors at home.",
+    keywords: [
+      "antibiotic resistance India surgery",
+      "hospital infection risk India",
+      "superbug risk medical tourism",
+      "CPE screening after hospital abroad",
+    ],
+    category: "Travel",
+    published: "2026-12-16",
+    updated: "2026-12-16",
+    readingMinutes: 4,
+    summary:
+      "India's latest national data shows high antibiotic resistance in hospital samples. That does not tell you your own risk, but it is a good reason to ask about infection control before you book.",
+    body: [
+      {
+        type: "p",
+        text: "More people are choosing India for treatment. Ministry of Tourism figures reported this week show over 520,000 medical arrivals from January to October 2026, more than in all of 2025. If you are thinking of joining them, ask about one risk early: infections that common antibiotics no longer treat well.",
+      },
+      { type: "h2", text: "What the latest Indian data shows" },
+      {
+        type: "p",
+        text: "In November 2026 the Indian Council of Medical Research (ICMR) released its resistance report for 2025. It drew on about 113,000 positive lab samples from 30 large hospitals, plus samples from 34 smaller ones. Press reports of its findings include:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Only 18.4% of E. coli samples responded to cefotaxime, a widely used antibiotic.",
+          "Well under half of Klebsiella pneumoniae samples responded to carbapenems, a group of strong antibiotics often kept for serious infections.",
+          "56.8% of Staphylococcus aureus samples were resistant to methicillin (MRSA).",
+        ],
+      },
+      { type: "h2", text: "What it does not show" },
+      {
+        type: "p",
+        text: "These are shares of samples that had already tested positive for bacteria. They are not the chance that a patient having planned surgery will get an infection. Results also vary with how ill patients are and how antibiotics are used locally.",
+      },
+      {
+        type: "p",
+        text: "Resistance is not only an Indian problem. In England, 22% of bloodstream infections from a group of key bacteria were resistant in 2025. But the risk is not equal everywhere: the US CDC says it may be higher in some countries or regions.",
+      },
+      { type: "h2", text: "Questions to ask the hospital" },
+      {
+        type: "p",
+        text: "India's national accreditation standards for hospitals (NABH, 6th edition) call for an infection control programme, tracking of infection rates, steps to prevent surgical wound infections, and monitoring of antibiotic use. So these are fair questions:",
+      },
+      {
+        type: "ol",
+        items: [
+          "Is your accreditation current, and does it cover this site?",
+          "What is your infection rate for my operation, and how do you measure it?",
+          "Who leads infection control, and who checks antibiotic use?",
+          "Do you test new patients for resistant bacteria, and when do you use single rooms?",
+          "Which antibiotics will I have, for how long, and why?",
+          "If I get an infection, will you run lab tests to guide treatment? Who pays for the extra stay?",
+        ],
+      },
+      {
+        type: "p",
+        text: "Ask for the answers in writing. A low infection rate is hard to compare if the hospital can't explain how it was counted. Our guide to [NABH and JCI accreditation](/blog/nabh-vs-jci-accreditation) explains how to check a certificate.",
+      },
+      { type: "h2", text: "What you can do yourself" },
+      {
+        type: "ul",
+        items: [
+          "Tell the team about recent hospital stays, antibiotics, allergies and any resistant infection you have had.",
+          "Wash before surgery. UK guidance from NICE advises a shower or bath the day before or on the day.",
+          "Don't shave the area. Razors may raise infection risk. If hair must go, staff should use clippers.",
+          "Take antibiotics only as prescribed. The World Health Organization says they should treat infections after surgery, not be used to prevent them. If you are given some to take home, ask what they are for. Don't stop a prescribed course without speaking to your doctor.",
+        ],
+      },
+      { type: "h2", text: "When you get home" },
+      {
+        type: "p",
+        text: "Tell every doctor, dentist and hospital that you had care abroad. You can carry resistant bacteria without feeling ill, and knowing this helps staff choose tests and protect other patients.",
+      },
+      {
+        type: "ul",
+        items: [
+          "United States: the CDC says people who stayed overnight in a health facility abroad in the past six months should be screened for a resistant group called CRE.",
+          "United Kingdom: national guidance says hospitals should strongly consider screening patients likely to stay overnight if they were in any hospital, at home or abroad, in the past 12 months.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Screening is usually a stool sample or a rectal swab. You may be given a single room. That is a precaution, not a judgement on your choice.",
+      },
+      {
+        type: "p",
+        text: "Bring home full records in English, including lab results and the name, dose and dates of every antibiotic. Get medical help quickly for fever, spreading redness, pus, a wound that opens, or pain that gets worse.",
+      },
+      { type: "h2", text: "Is it still worth going?" },
+      {
+        type: "p",
+        text: "That is for you and your own doctor to decide. Your general health, the type of operation and how long you can safely wait all matter. If you have a weak immune system, raise it before you book. Read our overview of [medical tourism risks](/blog/medical-tourism-risks-how-to-reduce) too, and include your infection questions when you [ask for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Talk to your own doctor before planning treatment abroad, and never stop or change prescribed medicines without their advice.",
+      },
+    ],
+    faq: [
+      {
+        q: "Does India's resistance data mean surgery there is unsafe?",
+        a: "Not by itself. The figures describe bacteria in positive hospital samples, not the risk for a person having planned surgery. They are a good reason to ask each hospital about its own infection rates and controls.",
+      },
+      {
+        q: "Will I be tested for resistant bacteria when I return home?",
+        a: "Possibly, if you are admitted to hospital. US and UK guidance both cover screening for patients with a recent hospital stay abroad. Tell staff about your treatment even if they don't ask.",
+      },
+    ],
+    sources: [
+      {
+        title: "Trav Talk: India's medical tourist arrivals, December 2026",
+        url: "https://travtalkindia.com/indias-medical-tourist-arrivals-cross-2025-numbers-touch-5-2-lakh-in-10-months/",
+      },
+      {
+        title:
+          "Daijiworld: ICMR report on antibiotic resistance, November 2026",
+        url: "https://daijiworld.com/news/newsDisplay?newsID=1335590",
+      },
+      {
+        title: "The Indian Practitioner: ICMR resistance report, November 2026",
+        url: "https://theindianpractitioner.com/icmr-report-warns-of-rising-antibiotic-resistance-as-common-drugs-lose-effectiveness-in-india/",
+      },
+      {
+        title:
+          "UK Health Security Agency: ESPAUR report 2025 to 2026, chapter 2",
+        url: "https://www.gov.uk/government/publications/english-surveillance-programme-for-antimicrobial-utilisation-and-resistance-espaur/espaur-report-2025-to-2026-chapter-2-antimicrobial-resistance-amr",
+      },
+      {
+        title: "CDC Yellow Book 2026: Medical tourism",
+        url: "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html",
+      },
+      {
+        title: "NABH: Hospital accreditation standards, 6th edition (2025)",
+        url: "https://portal.nabh.co/images/Standards/NABH%20Hospital%20Accreditation%20Standard%206th%20Edition%20January%202025.pdf",
+      },
+      {
+        title: "NICE: Personal preparation for surgery",
+        url: "https://www.nice.org.uk/guidance/qs49/chapter/quality-statement-1-personal-preparation-for-surgery",
+      },
+      {
+        title: "World Health Organization: Surgical site infections",
+        url: "https://www.who.int/news-room/questions-and-answers/item/surgical-site-infections",
+      },
+      {
+        title: "UK Health Security Agency: Framework of actions to contain CPE",
+        url: "https://wwl.nhs.uk/media/FOI/202425/November%202024/10233%20-%20UKHSA.%20Framework_of_actions_to_contain_CPE%20(2).%20September%202022.pdf",
+      },
+      {
+        title: "University Hospitals Plymouth NHS: CPE patient leaflet",
+        url: "https://www.plymouthhospitals.nhs.uk/display-pil/pil-carbapenamaseproducing-enterobacteriaceae-at-risk-7581",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

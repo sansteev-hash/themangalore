@@ -8,6 +8,123 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "bringing-prescription-medicines-to-india",
+    title: "Bringing your medicines to India: rules for medical travellers",
+    description:
+      "Can you bring prescription medicines to India? What the October 2026 notice says on strong painkillers and sedatives, plus papers, packing and customs tips.",
+    keywords: [
+      "bringing prescription medicines to India",
+      "can I take my medication to India",
+      "carrying controlled drugs to India",
+      "travelling to India with painkillers",
+    ],
+    category: "Travel",
+    published: "2026-12-17",
+    updated: "2026-12-17",
+    readingMinutes: 4,
+    summary:
+      "Most patients need to bring regular medicines with them. Here is what India's authorities say about quantities and prescriptions, why strong painkillers and sedatives need extra care, and how to pack.",
+    body: [
+      {
+        type: "p",
+        text: "If you are coming to India for treatment, you probably take medicines already. Bring them, but check the rules first. A medicine that is routine at home can be controlled somewhere else, and the UK's NHS travel advice names India among the countries with strict lists.",
+      },
+      { type: "h2", text: "What changed in October 2026" },
+      {
+        type: "p",
+        text: "On 17 October 2026, India's Central Bureau of Narcotics published a notice for international travellers. It covers medicines that count as narcotic drugs or psychotropic substances under Indian law. Some strong painkillers, sedatives and anxiety medicines can fall into this group. The notice says foreign nationals may carry limited quantities for their own medical use during their stay, subject to Indian law.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Quantity: only what your prescribed course needs, matching the dose and duration your doctor set. The notice gives no fixed number of days.",
+          "Prescription: it must be valid and show the medicine's name, the dosage and how long treatment lasts.",
+          "Other papers: carry supporting medical documents, and keep everything ready to show customs.",
+        ],
+      },
+      { type: "h2", text: "When you may need permission first" },
+      {
+        type: "p",
+        text: "Some substances are treated more strictly. India's Department of Revenue says those in Schedule I of the country's narcotics rules are prohibited. It tells travellers who need such medicines to ask the Narcotics Commissioner for permission well before they leave home, and to send the prescription with the application.",
+      },
+      {
+        type: "p",
+        text: "The October notice does not say clearly how the two fit together. So don't guess. If you take a strong painkiller, a sedative or any other controlled medicine, give its generic name to the Indian embassy or the Central Bureau of Narcotics and ask for a written answer before you book.",
+      },
+      { type: "h2", text: "Other medicines" },
+      {
+        type: "p",
+        text: "India's drug regulator has a separate process for medicines that are not approved for import or sale in India. Its guidance allows them in personal baggage for the passenger's own use, up to 100 average doses of any one drug. Larger amounts need approval. This is not a general allowance for controlled medicines. The guidance is also several years old, so confirm it if it applies to you.",
+      },
+      { type: "h2", text: "Your packing checklist" },
+      {
+        type: "ul",
+        items: [
+          "A copy of your prescription and a letter from your prescriber that uses generic names, because brand names differ between countries.",
+          "Medicines in their original, labelled packaging.",
+          "Your supply in hand luggage, with some extra in your hold bag in case one is lost.",
+          "Enough for the whole trip, plus extra for delays. For controlled medicines, stay within the prescribed amount and ask about delays in advance.",
+          "Advance contact with your airline about injectable medicines, insulin, oxygen or liquid medicine over 100 ml. You may need a letter from a health professional.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Check the rules for every country where you change planes, not just India. The UAE, for example, strictly regulates narcotic and psychotropic medicines. Leaving home can need paperwork too: UK travellers may need a licence to carry controlled medicines, usually for supplies of three months or more.",
+      },
+      { type: "h2", text: "Tell your hospital, and plan the trip home" },
+      {
+        type: "p",
+        text: "Send your full medicine list to the hospital before you travel, including over-the-counter and herbal products. Ask whether anything needs to change before surgery. Do not stop or change a prescribed medicine on your own. A [video consultation](/blog/video-consultation-before-medical-travel) is a good time to ask.",
+      },
+      {
+        type: "p",
+        text: "You may go home with new medicines. Ask for a prescription and discharge summary in English, with generic names. Then check that your own country, and any transit country, allows them. See our [packing checklist](/blog/what-to-pack-medical-trip-india) for the rest of your documents, or [ask us for a free quote](/#contact) if you are still planning.",
+      },
+      {
+        type: "note",
+        text: "General information, not medical or legal advice. Rules can change, and customs officers make the decision on arrival. Confirm with the Indian embassy, and speak to your own doctor or pharmacist before changing any medicine.",
+      },
+    ],
+    faq: [
+      {
+        q: "Can I bring prescription medicines to India?",
+        a: "Generally yes, for your own use and with a valid prescription. Controlled medicines have stricter rules, and some may need permission before you travel. Check the generic name with the Indian embassy.",
+      },
+      {
+        q: "How much controlled medicine can I carry?",
+        a: "The October 2026 notice sets no fixed number. It says to carry only what your prescribed course of treatment needs, in line with the dose and duration set by your doctor.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "Central Bureau of Narcotics: Public Notice 10/2026 for international travellers",
+        url: "https://www.cbn.gov.in/pdf/notification/PN-Foreign_Traveler-17-10-2026.pdf",
+      },
+      {
+        title:
+          "Department of Revenue, India: International travellers requiring NDPS for medical use",
+        url: "https://dor.gov.in/international-travellers-requiring-ndps-medical-use",
+      },
+      {
+        title: "CDSCO: Importing small quantities of drugs for personal use",
+        url: "https://cdsco.gov.in/opencms/export/sites/CDSCO_WEB/Pdf-documents/Consumer_Section_PDFs/personal_use.pdf",
+      },
+      {
+        title: "TravelHealthPro (UK): Medicines and travel",
+        url: "https://travelhealthpro.org.uk/factsheet/43/medicines-and-travel",
+      },
+      {
+        title: "NHS Fit for Travel: Travelling with medicines",
+        url: "https://fitfortravel.nhs.uk/advice/general-travel-health-advice/travelling-with-medicines",
+      },
+      {
+        title: "Embassy of India, Abu Dhabi: Public advisory",
+        url: "https://www.indembassyuae.gov.in/page/public-advisory/",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

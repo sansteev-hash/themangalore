@@ -8,6 +8,177 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "dialysis-while-travelling-india",
+    title: "Dialysis while travelling to India: planning, safety and costs",
+    description:
+      "On haemodialysis and planning a trip to India? How early to book, which infection checks to expect, who pays, and what happens when you return home.",
+    keywords: [
+      "dialysis in India for foreigners",
+      "holiday dialysis India",
+      "dialysis while travelling abroad",
+      "haemodialysis travel hepatitis risk",
+    ],
+    category: "Travel",
+    published: "2026-12-18",
+    updated: "2026-12-18",
+    readingMinutes: 4,
+    summary:
+      "You can have haemodialysis away from home, but a trip to India needs about three months of planning, a frank look at infection risk and a budget for paying yourself. Start with your own kidney team.",
+    body: [
+      {
+        type: "p",
+        text: "Haemodialysis usually runs three times a week, so any long trip has to be built around it. That is true whether you are visiting family in India, having treatment there, or travelling with a relative who is the patient.",
+      },
+      {
+        type: "p",
+        text: "It can be done. But UK kidney guidance puts India in its higher-risk group for infection, and that affects your care after you get home. Speak to your kidney team before you pay for anything.",
+      },
+      { type: "h2", text: "Start about three months ahead" },
+      {
+        type: "p",
+        text: "NHS England and the charity Kidney Care UK both suggest allowing three months to arrange dialysis abroad. Use the time in this order:",
+      },
+      {
+        type: "ol",
+        items: [
+          "Ask your kidney doctor whether you are well enough to travel, and for how long.",
+          "Check your hepatitis B protection. You may need a vaccine or a booster.",
+          "Find a dialysis unit near where you will stay. Get your dates, session length and price confirmed in writing.",
+          "Ask which blood test results the unit needs, and how recent they must be.",
+          "Only then book flights, insurance and your [medical visa](/blog/india-e-medical-visa-guide), if you need one.",
+        ],
+      },
+      { type: "h2", text: "Understand the infection risk" },
+      {
+        type: "p",
+        text: "Dialysis involves contact with blood, so poor hygiene can spread hepatitis B, hepatitis C and, less often, HIV. UK health department guidance from 2010 lists the Indian subcontinent as high risk, and Kidney Care UK still does today.",
+      },
+      {
+        type: "p",
+        text: "Indian research shows why. In a study of 109 haemodialysis patients at one teaching hospital in Rajasthan, published in 2024, about 36% had hepatitis C antibodies by the end. One hospital can't speak for the whole country, and standards differ between units. So ask about the exact unit you would use.",
+      },
+      { type: "h3", text: "Questions to ask the dialysis unit" },
+      {
+        type: "ul",
+        items: [
+          "Is the dialyser (the filter) new for every session, or is it ever reused?",
+          "How often are patients tested for hepatitis B, hepatitis C and HIV?",
+          "How do you separate patients who have one of these infections?",
+          "How many nurses are on each shift, and is a kidney doctor on site?",
+          "Are there back-up machines, and what happens in an emergency?",
+          "Is the hospital accredited, and does that cover the dialysis unit? Our guide to [NABH and JCI](/blog/nabh-vs-jci-accreditation) explains the difference.",
+        ],
+      },
+      { type: "h2", text: "What to expect when you go home" },
+      {
+        type: "p",
+        text: "Rules vary between units, so ask yours before you leave. As an example, a leaflet from one London NHS kidney service, dated December 2025, says patients back from higher-risk countries may:",
+      },
+      {
+        type: "ul",
+        items: [
+          "have dialysis in a side room for up to 12 weeks",
+          "have extra blood tests every two weeks during that time",
+          "be suspended from the transplant list for 12 weeks, until their tests are clear",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are waiting for a kidney, this may be the biggest cost of the trip. Talk it through with your transplant co-ordinator first. Kidney Care UK says you keep the waiting time you have built up, but you could still miss an offer while suspended.",
+      },
+      { type: "h2", text: "Who pays?" },
+      {
+        type: "table",
+        caption: "Routine dialysis in India: what public cover says",
+        head: ["If you are covered by", "What to expect"],
+        rows: [
+          [
+            "The NHS in England",
+            "You pay the full cost outside Europe and the countries with a UK health agreement. Kidney Care UK says you can't claim it back later.",
+          ],
+          [
+            "US Medicare",
+            "Not covered abroad, except during an inpatient stay in a few rare situations.",
+          ],
+          [
+            "Private or employer insurance",
+            "Ask the insurer in writing before you travel.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Ask for a price per session that lists the dialyser, medicines, blood tests and doctor's fees. Many standard travel policies leave out kidney disease, so declare it and check the wording. Our article on [insurance for medical travel](/blog/medical-tourism-insurance) covers the basics.",
+      },
+      { type: "h2", text: "What to carry" },
+      {
+        type: "ul",
+        items: [
+          "A letter from your kidney doctor confirming you are fit to fly and listing your medicines",
+          "Your dialysis prescription, target weight and recent blood results",
+          "Your medicines in hand luggage, with a copy of the prescription and a cool bag for any that need chilling",
+          "Phone numbers for your home unit and the unit in India",
+        ],
+      },
+      {
+        type: "p",
+        text: "Tell your home unit if you had a blood transfusion, surgery or dental work while away. It affects which checks you need.",
+      },
+      {
+        type: "p",
+        text: "If you are planning other treatment in India, tell every hospital about your dialysis at the first enquiry, so that both can be scheduled together. You can mention it when you [ask us for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Never skip or shorten dialysis, or change your medicines, to fit a trip. Your own kidney team should decide whether travel is safe for you, and your surgeon should advise when you can fly after any operation.",
+      },
+    ],
+    faq: [
+      {
+        q: "Can foreign visitors have dialysis in India?",
+        a: "It can be arranged, but you need a confirmed place before you travel and should expect to pay for it yourself. UK guidance suggests starting about three months ahead.",
+      },
+      {
+        q: "Will I lose my place on the transplant list if I travel to India?",
+        a: "You may be suspended for a period after you return, until blood tests are clear. Kidney Care UK says you keep the waiting time you have built up. Check the rules with your transplant co-ordinator before booking.",
+      },
+      {
+        q: "Does Medicare pay for dialysis in India?",
+        a: "No, not for routine dialysis. Medicare says it covers dialysis outside the US only during an inpatient hospital stay in a few specific situations.",
+      },
+    ],
+    sources: [
+      {
+        title: "NHS England: Dialysis away from base FAQs (January 2023)",
+        url: "https://www.england.nhs.uk/commissioning/wp-content/uploads/sites/12/2023/02/Dialysis-away-from-base-FAQs.pdf",
+      },
+      {
+        title: "Kidney Care UK: Dialysis away from base (updated June 2026)",
+        url: "https://kidneycareuk.org/kidney-disease-information/living-with-kidney-disease/travelling-with-ckd/dialysis-away-from-base-dafb/",
+      },
+      {
+        title:
+          "London NHS kidney service: Dialysis away from base leaflet (December 2025)",
+        url: "https://www.kch.nhs.uk/wp-content/uploads/2025/12/4745-Dialysis-Away-from-Base-DAFB-leaflet-v5_FINAL.pdf",
+      },
+      {
+        title:
+          "UK Department of Health: Guidelines for dialysis away from base (2010)",
+        url: "https://assets.publishing.service.gov.uk/media/5a7e151fed915d74e6223fd9/guidelines_dialysis_away_from_base.pdf",
+      },
+      {
+        title:
+          "Cureus (2024): Hepatitis C among haemodialysis patients in Western Rajasthan",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11409157",
+      },
+      {
+        title:
+          "Medicare.gov: Medicare coverage outside the United States (April 2026)",
+        url: "https://www.medicare.gov/media/4541",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

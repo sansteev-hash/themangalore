@@ -8,6 +8,146 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "india-new-medical-visa-rules-m1-m3",
+    title: "India's new medical visas: what M-1 to M-4 mean for patients",
+    description:
+      "India plans one-year, multiple-entry medical visas, with new M-1 to M-4 categories. What is changing, what is not yet clear, and how to plan your trip now.",
+    keywords: [
+      "India new medical visa rules",
+      "M-1 visa India",
+      "India medical visa one year multiple entry",
+      "India visa changes 2026 medical treatment",
+      "M-2 medical attendant visa India",
+    ],
+    category: "Travel",
+    published: "2026-12-19",
+    updated: "2026-12-19",
+    readingMinutes: 4,
+    summary:
+      "India has announced medical visas that last one year by default and allow repeat visits. The target is the end of 2026, but no start date had been confirmed in the sources we checked on 19 December. Here is how to plan in the meantime.",
+    body: [
+      {
+        type: "p",
+        text: "India is changing its visa system, and patients stand to gain. On 11 November 2026 the Ministry of Home Affairs announced fewer visa types, shorter forms and longer medical visas. The important catch is timing: the change has been announced, but we found no confirmation that it has started.",
+      },
+      { type: "h2", text: "What is changing for patients" },
+      {
+        type: "p",
+        text: "Medical visas will be split by type of treatment. Visas for patients will last one year by default and allow multiple entries. The government says this includes the e-visa versions.",
+      },
+      {
+        type: "table",
+        caption: "The announced visa categories most relevant to patients",
+        head: ["Visa", "Who it is for", "Announced validity"],
+        rows: [
+          [
+            "M-1",
+            "Patients having treatment other than AYUSH",
+            "One year by default, multiple entries",
+          ],
+          ["M-2", "Attendants of M-1 patients", "Not stated in the release"],
+          [
+            "M-3",
+            "Patients having AYUSH treatment, such as Ayurveda",
+            "One year by default, multiple entries",
+          ],
+          ["M-4", "Attendants of M-3 patients", "Not stated in the release"],
+          [
+            "V-1",
+            "Visitors, including for medical consultations and short treatment",
+            "30 days, multiple entries",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "The V-1 is part of the new Visitor Visa, which replaces the Tourist Visa. Application forms should also get shorter, with 65–70% fewer fields.",
+      },
+      { type: "h2", text: "Why multiple entries matter" },
+      {
+        type: "p",
+        text: "Some care needs more than one trip. You might have tests first and surgery later, or return for a check-up. A one-year visa could cover those visits without a new application each time. It may also make it easier to go home between stages, if your doctors agree that you are fit to travel.",
+      },
+      { type: "h2", text: "What is still unclear" },
+      {
+        type: "ul",
+        items: [
+          "The start date. The government's target is the end of 2026. An immigration firm's notice, updated on 11 December, said no implementation guidance had been issued.",
+          "Existing visas. It is not clear how visas already issued, or applications in progress, will be treated.",
+          "Length of each stay. A visa valid for one year does not always let you stay for a whole year at a time. The announcement gives no limit per visit.",
+          "Short treatment. The announcement does not define which treatments are short enough for a V-1.",
+          "Details such as fees, the number of attendants and local registration. The announcement does not cover them.",
+        ],
+      },
+      { type: "h2", text: "What to do if you are planning a trip now" },
+      {
+        type: "ol",
+        items: [
+          "Check the official Indian e-Visa portal, or ask your nearest Indian mission, on the day you apply. Use the categories you see there.",
+          "Don't delay urgent care to wait for the new visa. Ask your own doctor how soon you need treatment.",
+          "Tell the hospital if you may need more than one visit, and ask for the expected dates in writing.",
+          "Choose the visa that matches your real plans. If you are unsure whether a consultation or minor treatment needs a medical visa, get a written answer from the mission.",
+          "Read your visa grant closely. Check the expiry date, the number of entries, the length of stay and any registration instructions.",
+          "Avoid non-refundable flights until your visa is approved.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [e-Medical visa guide](/blog/india-e-medical-visa-guide) and [companion visa guide](/blog/e-medical-attendant-visa-companions) were written for the system before this change. Check each rule against the official portal. If you are coming for Ayurveda or naturopathy, see our [AYUSH visa guide](/blog/ayush-visa-india-traditional-medicine) too.",
+      },
+      { type: "h2", text: "A simpler visa is not a reason to rush" },
+      {
+        type: "p",
+        text: "A visa shows that you may travel. It says nothing about whether a treatment is right for you, or how good a hospital is. Check accreditation, the surgeon's experience and your aftercare plan first. If you would like help with the planning, you can ask us for a [free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical, legal or immigration advice. Checked on 19 December 2026. Visa rules can change quickly, so follow the official portal and the conditions on your own visa. Talk to your own doctor before you travel for treatment.",
+      },
+    ],
+    faq: [
+      {
+        q: "Is India's one-year medical visa available now?",
+        a: "We could not confirm that it is. The government's target is the end of 2026, and no start date appeared in the sources we checked on 19 December 2026. Check the official Indian e-Visa portal before you apply.",
+      },
+      {
+        q: "Can I have treatment in India on the new Visitor Visa?",
+        a: "The announcement says the 30-day V-1 will cover medical consultations and short-duration treatment. It does not define short-duration, so ask an Indian mission about your case.",
+      },
+      {
+        q: "Which new visa will my companion need?",
+        a: "The M-2 is for attendants of M-1 patients, and the M-4 is for attendants of M-3 patients. The announcement does not say how many attendants each patient may bring.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "PIB, Ministry of Home Affairs: India rationalizes visa regime (11 November 2026)",
+        url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335182&reg=48&lang=2",
+      },
+      {
+        title:
+          "Envoy Global: India consolidates visa categories (updated 11 December 2026)",
+        url: "https://www.envoyglobal.com/news-alert/india-consolidates-visa-categories-and-simplifies-application-forms/",
+      },
+      {
+        title:
+          "Fragomen: Simplification of Indian visa categories (12 November 2026)",
+        url: "https://www.fragomen.com/insights/india-simplification-of-visa-categories-and-reduction-in-application-information-requirements.html",
+      },
+      {
+        title:
+          "VisasNews: India's Tourist Visa to become Visitor Visa (12 November 2026)",
+        url: "https://visasnews.com/en/india-tourist-visa-to-become-visitor-visa-with-two-new-categories/",
+      },
+      {
+        title:
+          "Punekar News: New visa regime and medical tourism (18 December 2026)",
+        url: "https://www.punekarnews.in/indias-new-visa-regime-could-boost-medical-tourism-ease-travel-for-foreign-patients/",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

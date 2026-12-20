@@ -8,6 +8,165 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "cancer-second-opinion-india",
+    title: "Getting a cancer second opinion from India: a step-by-step guide",
+    description:
+      "How to get a cancer second opinion from India before you travel: records and biopsy slides to gather, questions to ask, and how to avoid harmful delay.",
+    keywords: [
+      "cancer second opinion India",
+      "online cancer second opinion India",
+      "second opinion before cancer treatment abroad",
+      "send biopsy slides for second opinion",
+    ],
+    category: "Travel",
+    published: "2026-12-20",
+    updated: "2026-12-20",
+    readingMinutes: 4,
+    summary:
+      "A second opinion can confirm your cancer diagnosis or open up other options, and the first step rarely needs a flight. Here is what to send, what to ask and how to protect your treatment dates at home.",
+    body: [
+      {
+        type: "p",
+        text: "More people are travelling to India for care. Ministry of Tourism figures reported on 14 December 2026 show over 520,000 arrivals for medical treatment from January to October, already more than in all of 2025. If you have cancer, though, the first question is not where to fly. It is whether the diagnosis and plan are right for you.",
+      },
+      { type: "h2", text: "What a second opinion can and can't do" },
+      {
+        type: "p",
+        text: "A 2016 review looked at 13 studies of cancer patients who asked for a second opinion. Depending on the study, the first diagnosis or treatment plan was confirmed in 43–82% of cases. Something changed, such as the diagnosis, treatment or outlook, in 12–69%.",
+      },
+      {
+        type: "p",
+        text: "Those ranges are wide, and the authors rated the risk of bias as high in every study. A different opinion is not always a better one, and the review found little evidence on whether patients did better afterwards. Treat a second opinion as a way to check and understand your plan, not as a promise of a new answer.",
+      },
+      { type: "h2", text: "First, ask about timing" },
+      {
+        type: "p",
+        text: "Some cancers need treatment quickly. Cancer Research UK warns that a second opinion may delay the start of treatment. Before you do anything else:",
+      },
+      {
+        type: "ul",
+        items: [
+          "Ask your current doctor whether waiting could harm you, and how long is safe.",
+          "Keep the tests and treatments you have already booked, if you can.",
+          "Tell your doctor what you are planning. The US National Cancer Institute (NCI) says most doctors welcome a second opinion, and you will need their help to release your records.",
+        ],
+      },
+      {
+        type: "p",
+        text: "In the UK there is no legal right to a second opinion, but professional guidance says doctors must respect your right to ask for one.",
+      },
+      { type: "h2", text: "What to gather" },
+      {
+        type: "table",
+        caption: "Records to collect for a cancer second opinion",
+        head: ["Record", "Why it matters"],
+        rows: [
+          [
+            "Pathology report",
+            "Summarises the cancer type and grade, and often margins, lymph nodes and stage",
+          ],
+          [
+            "Biopsy slides or tissue block",
+            "Lets another pathologist examine the sample, not just read the report",
+          ],
+          [
+            "Biomarker or genetic test results",
+            "May affect which medicines are suitable",
+          ],
+          [
+            "Scan images as well as the reports",
+            "Lets the new team look at the pictures for themselves",
+          ],
+          [
+            "Treatment summary and medicine list",
+            "Shows what you have already had and what you take now",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Slides and blocks are held by the laboratory or hospital that handled your biopsy or surgery. Before you send them, ask the receiving team whether it reviews outside samples, what it charges and how to ship them. Ask your own hospital whether the samples must be returned. Keep copies of every document.",
+      },
+      { type: "h2", text: "How to do it from home" },
+      {
+        type: "ol",
+        items: [
+          "Write down your main question. For example: is the diagnosis certain, or is surgery needed?",
+          "Send your records before the call, and check that they can be opened.",
+          "Hold a [video consultation](/blog/video-consultation-before-medical-travel) with a cancer specialist who treats your type of cancer.",
+          "Ask for the opinion in writing, with the reasons behind it.",
+          "Take it back to your own doctor and compare the two plans together.",
+        ],
+      },
+      {
+        type: "p",
+        text: "India also has a National Cancer Grid, a network of cancer centres, research institutes, patient groups and charities that works towards uniform standards of care. It says it helps patients get second opinions from its member hospitals.",
+      },
+      { type: "h2", text: "Questions worth asking" },
+      {
+        type: "ul",
+        items: [
+          "Do you agree with the diagnosis and stage? Did you review the slides yourselves?",
+          "Has a team of surgeons, cancer doctors and radiotherapy doctors discussed my case?",
+          "What are my options, including having the same treatment at home?",
+          "What is the aim: cure, control or relief of symptoms?",
+          "How many visits or cycles would I need, and who would look after me between them?",
+        ],
+      },
+      { type: "h2", text: "If you are thinking of travelling" },
+      {
+        type: "p",
+        text: "A second opinion does not commit you to treatment in India, and the second doctor does not automatically take over your care. Cancer treatment can mean many visits over months, so agree follow-up with your home team before you book. Check [what your insurance covers](/blog/medical-tourism-insurance), read about [the risks of treatment abroad](/blog/medical-tourism-risks-how-to-reduce), and ask your cancer team whether you are fit to fly. If both teams recommend the same treatment, having it close to home and family may be the better choice.",
+      },
+      {
+        type: "p",
+        text: "If you would like a written estimate to compare, you can [ask Tideveda for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Don't stop or delay cancer treatment or prescribed medicines while you wait for a second opinion unless your own cancer team agrees.",
+      },
+    ],
+    faq: [
+      {
+        q: "Do I need to travel to India for a cancer second opinion?",
+        a: "Often not at first. Many reviews can start with your records and a video call. The specialist may still want to examine you or repeat tests before recommending treatment.",
+      },
+      {
+        q: "Will a second opinion delay my cancer treatment?",
+        a: "It can. Ask your current doctor whether a delay would be harmful, and keep your existing appointments if possible while you wait.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "TravTalk India: Medical tourist arrivals, January to October 2026 (Ministry of Tourism figures)",
+        url: "https://travtalkindia.com/indias-medical-tourist-arrivals-cross-2025-numbers-touch-5-2-lakh-in-10-months/",
+      },
+      {
+        title:
+          "Ruetters et al., 2016: Systematic review of second opinions in cancer care",
+        url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11819084/",
+      },
+      {
+        title: "Cancer Research UK: Getting a second opinion",
+        url: "https://www.cancerresearchuk.org/about-cancer/treatment/access-to-treatment/different-doctor-second-opinion",
+      },
+      {
+        title: "US National Cancer Institute: Finding cancer care",
+        url: "https://www.cancer.gov/about-cancer/managing-care/finding-cancer-care",
+      },
+      {
+        title: "US National Cancer Institute: Surgical pathology reports",
+        url: "https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/pathology-reports-fact-sheet",
+      },
+      {
+        title: "National Cancer Grid, India",
+        url: "https://tmc.gov.in/ncg",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

@@ -8,6 +8,172 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "medical-records-for-treatment-in-india",
+    title:
+      "Medical records for treatment in India: what to send and bring home",
+    description:
+      "Which medical records and scans to gather before treatment in India, how to share them safely, and what to collect from the hospital before you fly home.",
+    keywords: [
+      "medical records for treatment abroad",
+      "medical records for treatment in India",
+      "get medical records from hospital in India",
+      "share MRI scan with doctor abroad",
+    ],
+    category: "Travel",
+    published: "2026-12-21",
+    updated: "2026-12-21",
+    readingMinutes: 4,
+    summary:
+      "Good records help a hospital in India plan your care, and help your own doctor look after you when you return. Here is what to gather, how to share it, and what to collect before you leave.",
+    body: [
+      {
+        type: "p",
+        text: "More people are travelling to India for care. Trade press, citing the Ministry of Tourism, reports over 520,000 arrivals for medical treatment between January and October 2026, already more than in all of 2025. Each trip has two handovers: from your doctor at home to a team in India, and back again. Your records connect them.",
+      },
+      { type: "h2", text: "What to gather before you ask for a quote" },
+      {
+        type: "ul",
+        items: [
+          "A recent letter or summary from your doctor, with your diagnosis and treatment so far.",
+          "Results of blood tests and any other tests linked to your condition.",
+          "Scans: the image files as well as the written reports.",
+          "Notes from past operations, including any implant details.",
+          "Your allergies and long-term conditions.",
+          "Every medicine you take: brand name, generic name, maker and dose.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Start early, because records can take time to arrive. In England, for example, NHS organisations normally have one calendar month to answer a request for your records. Complex requests can take up to two months more. Copies are free in most cases.",
+      },
+      { type: "h2", text: "Send the real scan files, not photos" },
+      {
+        type: "p",
+        text: "Hospitals store scans in a worldwide standard format called DICOM. Ask for your images on a disc or as a download in that format. Pictures saved as JPEG are easy to open, but may not be good enough for a diagnosis. Check that the files open and carry your name before you send them.",
+      },
+      {
+        type: "p",
+        text: "If your records are not in English, ask the hospital whether it needs a translation. Send the original along with it. Then use a [video consultation](/blog/video-consultation-before-medical-travel) to ask whether anything is missing or too old to rely on.",
+      },
+      { type: "h2", text: "Share them safely" },
+      {
+        type: "ul",
+        items: [
+          "Ask who will see your records, why, and how long they will be kept.",
+          "Send them only to people who need them for your care or your quote.",
+          "Use a password-protected file or a secure upload link if you can. Send the password separately.",
+          "Keep your own full set, and carry a copy in your hand luggage.",
+        ],
+      },
+      {
+        type: "p",
+        text: "India is also bringing in new privacy rules, announced in November 2025 with an 18-month phase-in. They call for clear consent notices. They also let people ask for a copy of their data, have mistakes corrected and, in some cases, have it erased. Some duties may not apply yet, so ask how your request would be handled today.",
+      },
+      { type: "h2", text: "What to collect before you fly home" },
+      {
+        type: "p",
+        text: "The US Centers for Disease Control and Prevention (CDC) and the Canadian government both advise getting copies of all your records before you leave. Ask for them in English. We suggest this list:",
+      },
+      {
+        type: "table",
+        caption: "Records to collect before you leave India",
+        head: ["Document", "Why it helps at home"],
+        rows: [
+          [
+            "Discharge summary",
+            "Shows your diagnosis, treatment and any problems",
+          ],
+          ["Operation note", "Tells another surgeon exactly what was done"],
+          [
+            "Implant details, if any",
+            "Identifies the make, model and serial or batch number",
+          ],
+          [
+            "Test results and scan files",
+            "Gives your doctor something to compare with later",
+          ],
+          [
+            "Medicine list and prescriptions",
+            "Shows what to take, how much and for how long",
+          ],
+          [
+            "Follow-up plan and contact",
+            "Says which checks you need, when, and whom to call",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Ask a day or two before discharge, not on the way to the airport. India's medical ethics rules say doctors should keep inpatient records for three years from the start of treatment. They should provide them within 72 hours when a patient or authorised attendant asks. A hospital may want a written request and proof of identity.",
+      },
+      { type: "h2", text: "When you are back" },
+      {
+        type: "p",
+        text: "Give your own doctor the full set and go through it together. Canada's advice is to tell any health professional you see for at least 12 months that you were treated abroad. Do not wait for a routine visit if you have a fever, or redness or swelling around a wound. Get medical help straight away.",
+      },
+      {
+        type: "p",
+        text: "Good paperwork does not remove the [risks of treatment abroad](/blog/medical-tourism-risks-how-to-reduce), but it makes problems easier to spot and treat. If you would like help working out what to send, [ask us for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical or legal advice. Talk to your own doctor before you arrange treatment abroad, and keep taking prescribed medicines unless your doctor tells you otherwise.",
+      },
+    ],
+    faq: [
+      {
+        q: "How do I send an MRI or CT scan to a doctor in India?",
+        a: "Ask the place that took the scan for the DICOM image files and the written report. Send both through the secure method the hospital in India recommends. Photos or JPEG copies may not be clear enough for a diagnosis.",
+      },
+      {
+        q: "Can I get my records after I have left India?",
+        a: "You can ask, but it is easier before you leave. India's medical ethics rules say doctors should keep inpatient records for three years from the start of treatment and provide them within 72 hours of a request from the patient or an authorised attendant.",
+      },
+    ],
+    sources: [
+      {
+        title: "CDC: Medical tourism, travel to another country for care",
+        url: "https://wwwnc.cdc.gov/travel/page/medical-tourism",
+      },
+      {
+        title: "CDC Yellow Book: Medical tourism",
+        url: "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html",
+      },
+      {
+        title: "Government of Canada: Receiving medical care outside Canada",
+        url: "https://travel.gc.ca/travelling/health-safety/medical-care-outside-canada",
+      },
+      {
+        title: "NHS England: Subject access requests",
+        url: "https://transform.england.nhs.uk/information-governance/guidance/subject-access-requests",
+      },
+      {
+        title: "DICOM: Medical images on CDs",
+        url: "https://www.dicomstandard.org/using/cds",
+      },
+      {
+        title: "DICOM: About the standard",
+        url: "https://www.dicomstandard.org/about",
+      },
+      {
+        title: "PIB: Digital Personal Data Protection Rules, 2025",
+        url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655",
+      },
+      {
+        title: "Indian Journal of Medical Ethics: Medical records",
+        url: "https://ijme.in/articles/medical-records/?galley=print",
+      },
+      {
+        title: "LawBhoomi: How a patient can get records from a hospital",
+        url: "https://lawbhoomi.com/how-can-a-patient-get-medical-records-from-a-hospital/",
+      },
+      {
+        title: "TravTalk India: Medical tourist arrivals, January–October 2026",
+        url: "https://travtalkindia.com/indias-medical-tourist-arrivals-cross-2025-numbers-touch-5-2-lakh-in-10-months/",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

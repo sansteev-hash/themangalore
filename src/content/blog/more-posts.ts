@@ -8,6 +8,121 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "aftercare-after-treatment-abroad",
+    title:
+      "Aftercare after treatment abroad: plan your follow-up before you fly",
+    description:
+      "Who looks after you once you are home from surgery in India? How to plan records, follow-up checks and complication care before you travel.",
+    keywords: [
+      "aftercare after surgery abroad",
+      "follow-up care medical tourism",
+      "complications after surgery abroad NHS",
+      "medical records treatment abroad",
+    ],
+    category: "Travel",
+    published: "2026-12-22",
+    updated: "2026-12-22",
+    readingMinutes: 5,
+    summary:
+      "Most of your recovery happens after you leave the hospital, and much of it at home. Settle who will check your progress, who holds your records and who pays if something goes wrong before you book.",
+    body: [
+      {
+        type: "p",
+        text: "More people than ever are travelling to India for treatment. India's Ministry of Tourism counted over 5.2 lakh (520,000) foreign arrivals for medical treatment from January to October 2026, already more than in all of 2025. On 18 December 2026 the ministry also launched Shifa in India, a website for patients from the 22 Arab League countries.",
+      },
+      {
+        type: "p",
+        text: "Much of the talk is about prices and hospitals. But a good result also depends on what happens after you fly home. This guide covers how to plan it.",
+      },
+      { type: "h2", text: "Why aftercare matters" },
+      {
+        type: "p",
+        text: "A UK review published in BMJ Open in January 2026 looked at patients who needed NHS care for complications after surgery abroad, mostly weight-loss and cosmetic operations. It found 655 such patients between 2011 and 2024. Where details were reported, at least 53% had moderate to severe complications. Treating each patient cost the NHS between about £1,058 and £19,549.",
+      },
+      {
+        type: "p",
+        text: "The authors note that complications are usually treated by the patient's home health service. They also found almost no data on long-term follow-up. In short, the home end of the trip is often the weakest link, so plan it first.",
+      },
+      { type: "h2", text: "Before you book" },
+      {
+        type: "ul",
+        items: [
+          "Talk to your own GP or specialist. The NHS advises this because your home doctor may be part of your aftercare.",
+          "Ask the hospital for a written agreement. UK travel health guidance suggests it should say who pays for aftercare, dressings, discharge medicines, any extra stay and local follow-up.",
+          "Be wary of any offer that does not mention aftercare at all. The NHS lists this as a warning sign.",
+          "Check your insurance covers complications and, ideally, medical evacuation home. A UK GHIC or EHIC does not cover planned treatment.",
+        ],
+      },
+      { type: "h2", text: "Before you leave India" },
+      {
+        type: "ul",
+        items: [
+          "Collect copies of all your records: the operation note, discharge summary, scans, X-rays, test results and the names and doses of every medicine.",
+          "Ask your surgeon what normal healing looks like, which warning signs need urgent help, and how to reach the team after you get home.",
+          "Agree when your stitches, wounds or implants should be checked, and who will do it at home.",
+          "Stay in India long enough to recover. Your surgeon decides when you are fit to fly. Read more in our guide to [flying after surgery](/blog/flying-after-surgery-blood-clots).",
+        ],
+      },
+      { type: "h2", text: "Once you are home" },
+      {
+        type: "p",
+        text: "Book an appointment with your GP soon after you return and share your records. Keep taking the medicines you were prescribed unless a doctor tells you otherwise. Some problems appear weeks or even months later, so keep your records handy. Some operations need long-term checks: UK guidance says weight-loss surgery needs lifelong yearly reviews.",
+      },
+      {
+        type: "p",
+        text: "If you notice worrying symptoms, such as fever, spreading redness, a leg that is swollen and painful, or shortness of breath, get medical help where you are straight away. Do not wait to contact the overseas team first.",
+      },
+      { type: "h2", text: "Follow-up by video" },
+      {
+        type: "p",
+        text: "Ask whether your surgeon offers video follow-up calls after you return. These can be useful for questions and reviewing scans, but they cannot replace an in-person check when something is wrong. See how a [video consultation](/blog/video-consultation-before-medical-travel) works.",
+      },
+      {
+        type: "p",
+        text: "Tideveda can help you ask the right aftercare questions before you commit. [Ask us for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Talk to your own doctor before and after any treatment abroad, and follow your surgeon's advice on when it is safe to travel.",
+      },
+    ],
+    faq: [
+      {
+        q: "Who treats complications after surgery abroad?",
+        a: "Usually your home health service, according to a 2026 UK review in BMJ Open. Check what your insurance covers and what you may have to pay yourself.",
+      },
+      {
+        q: "What records should I bring home?",
+        a: "Copies of all your medical records, including the discharge summary, operation note, scans, X-rays and a list of your medicines.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "Trav Talk India: Medical tourist arrivals touch 5.2 lakh in 10 months (Dec 2026)",
+        url: "https://travtalkindia.com/indias-medical-tourist-arrivals-cross-2025-numbers-touch-5-2-lakh-in-10-months/",
+      },
+      {
+        title:
+          "Arab News: India targets Arab markets with new medical tourism platform (Dec 2026)",
+        url: "https://www.arabnews.com/world/india-targets-arab-markets-with-new-medical-tourism-platform-3016960",
+      },
+      {
+        title:
+          "BMJ Group: Complications of medical tourism may cost NHS up to £20,000 per patient",
+        url: "https://bmjgroup.com/postoperative-complications-of-medical-tourism-may-cost-nhs-up-to-20000-patient/",
+      },
+      {
+        title: "NHS: Treatment abroad checklist",
+        url: "https://www.nhs.uk/using-the-nhs/healthcare-abroad/going-abroad-for-treatment/treatment-abroad-checklist/",
+      },
+      {
+        title: "TravelHealthPro (UK): Travelling for treatment",
+        url: "https://travelhealthpro.org.uk/factsheets/travelling-for-treatment-medical-tourism",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

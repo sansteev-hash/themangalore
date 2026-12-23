@@ -8,6 +8,125 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "weight-loss-surgery-abroad-safety",
+    title: "Weight-loss surgery abroad: a safety checklist before you book",
+    description:
+      "Thinking of bariatric surgery abroad? What European experts and NHS data say about the risks, and the checks to make before you travel to India.",
+    keywords: [
+      "bariatric surgery abroad",
+      "weight loss surgery India safety",
+      "gastric sleeve abroad risks",
+      "bariatric surgery medical tourism",
+    ],
+    category: "Travel",
+    published: "2026-12-23",
+    updated: "2026-12-23",
+    readingMinutes: 5,
+    summary:
+      "Weight-loss surgery abroad can work well, but the risks are real. European experts agreed safety rules in 2025, and a 2026 review counted hundreds of UK patients treated for complications. Here is a checklist to follow before you book.",
+    body: [
+      {
+        type: "p",
+        text: "Weight-loss (bariatric) surgery, such as a gastric sleeve or bypass, changes how much you can eat and how your body handles food. For many people with severe obesity it improves health. It is also a big operation that needs years of follow-up. That makes the choice of where to have it more important than for many other procedures.",
+      },
+      { type: "h2", text: "Why more people look abroad" },
+      {
+        type: "p",
+        text: "Waiting is one reason. NHS England figures published on 10 December 2026 show 7.4 million treatment pathways waiting at the end of October 2026. Only 65.8% had waited 18 weeks or less, against a 92% standard. These figures cover all specialties, not just weight-loss surgery, but they explain why many patients compare options overseas.",
+      },
+      {
+        type: "p",
+        text: "India is one of those options. Government figures released on 3 December 2026 record over 5.06 lakh (about 506,000) foreign arrivals for medical purposes in 2025, and over 5.20 lakh from January to October 2026.",
+      },
+      { type: "h2", text: "What can go wrong" },
+      {
+        type: "p",
+        text: "A rapid review in BMJ Open, publicised in January 2026, found 655 patients treated by the NHS between 2011 and 2024 for complications after surgery abroad. Of these, 385 had had bariatric surgery. Where details were recorded, at least 53% of complications were moderate to severe. Treating them cost the NHS between about £1,058 and £19,549 per patient. The authors say the true numbers are probably higher, because no one tracks how many people travel.",
+      },
+      {
+        type: "p",
+        text: "UK surgical societies have named the usual problems: poor checks before surgery, several procedures done at once, flying home too soon, and no follow-up afterwards. Without follow-up, patients can regain weight or develop vitamin and mineral deficiencies.",
+      },
+      { type: "h2", text: "A safety checklist" },
+      {
+        type: "p",
+        text: "In 2025, European obesity and surgery bodies (EASO, IFSO-EC and ECPO) agreed guidance for patients who travel. Their main points, in plain terms:",
+      },
+      {
+        type: "ol",
+        items: [
+          "Choose an accredited centre, and a recognised procedure. Avoid anything still experimental.",
+          "Be wary of discounts and special offers. Ask for the full cost, payment terms and the surgeon's credentials in writing.",
+          "Share your medical records before you go, and expect a full assessment. This can include an endoscopy, a team review and alcohol screening.",
+          "Get clear information about risks, and give written consent before you travel, not on the day.",
+          "Plan to stay at least five days after the operation. Your surgeon decides when you are fit to fly.",
+          "Make sure the operating team will follow you up for two years and talk to your own doctor at home.",
+          "Ask how surgery may change the way your regular medicines are absorbed. Do not change any prescribed medicine without your doctor.",
+          "Take home every document: the operation notes, discharge letter and test results, translated if needed.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The guidance also says people with a BMI under 30 should not have this surgery. In India, hospital accreditation is mainly through NABH or JCI; our [guide to NABH and JCI](/blog/nabh-vs-jci-accreditation) explains the difference.",
+      },
+      { type: "h2", text: "Talk to your doctor at home first" },
+      {
+        type: "p",
+        text: "UK specialists advise seeing a surgeon at home before booking abroad. Even if you then travel, your own doctor will help with care later. Find out which complications your home health service will treat and which costs could fall on you, and check your [travel insurance](/blog/medical-tourism-insurance) for exclusions.",
+      },
+      {
+        type: "p",
+        text: "If you want to compare options, Tideveda can share accredited hospital options in Mangaluru and a [free, no-obligation quote](/#contact). For a wider view of risks, read [medical tourism risks and how to reduce them](/blog/medical-tourism-risks-how-to-reduce).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Whether weight-loss surgery is right for you, which procedure, and when you can fly afterwards are decisions for you and your surgeon. Keep seeing your own doctor and do not stop any prescribed medicine without their advice.",
+      },
+    ],
+    faq: [
+      {
+        q: "How long should I stay in India after bariatric surgery?",
+        a: "European guidance recommends staying at least five days after the operation. Many patients stay longer. Your surgeon decides when it is safe to fly.",
+      },
+      {
+        q: "Who looks after me when I get home?",
+        a: "Experts recommend two years of follow-up by the team that operated, working with your doctor at home. Agree how this will work before you book.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "NHS England: Referral to treatment waiting times, October 2026 (published 10 December 2026)",
+        url: "https://www.england.nhs.uk/statistics/wp-content/uploads/sites/2/2026/12/Oct26-RTT-SPN-Publication-PDF-397K-OxlPCI.pdf",
+      },
+      {
+        title:
+          "PIB: First meeting of the reconstituted National Medical and Wellness Tourism Promotion Board (3 December 2026)",
+        url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2345340",
+      },
+      {
+        title:
+          "BMJ Group: Postoperative complications of medical tourism may cost NHS up to £20,000 per patient",
+        url: "https://bmjgroup.com/postoperative-complications-of-medical-tourism-may-cost-nhs-up-to-20000-patient/",
+      },
+      {
+        title:
+          "King's College London: Weight loss surgery tourism sparks warning from academics",
+        url: "https://www.kcl.ac.uk/news/weight-loss-surgery-tourism-sparks-warning-academics",
+      },
+      {
+        title:
+          "EurekAlert (EASO): Obesity surgery tourism, approved centres only",
+        url: "https://www.eurekalert.org/news-releases/1074022",
+      },
+      {
+        title:
+          "Bariatric News: BAAPS and BOMSS joint statement on surgical tourism",
+        url: "https://www.bariatricnews.net/post/joint-baaps-bomss-issue-statement-on-surgical-tourism",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

@@ -8,6 +8,132 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "diabetes-surgery-travel-india",
+    title: "Diabetes and surgery in India: how to plan your treatment and trip",
+    description:
+      "Have diabetes and planning surgery in India? What blood sugar checks to expect, how to pack insulin and medicines, and how to handle long flights.",
+    keywords: [
+      "diabetes surgery abroad",
+      "travelling with diabetes for surgery",
+      "HbA1c before surgery",
+      "diabetes medical tourism India",
+    ],
+    category: "Travel",
+    published: "2026-12-24",
+    updated: "2026-12-24",
+    readingMinutes: 4,
+    summary:
+      "Diabetes does not rule out planned surgery abroad, but it needs more preparation. UK guidance suggests aiming for an HbA1c under 69 mmol/mol (8.5%) before referral, packing two to three times your usual supplies and keeping insulin in hand luggage.",
+    body: [
+      {
+        type: "p",
+        text: "Many people who travel for a knee, hip or heart operation also live with diabetes. That is not a reason to stay home. But it does mean a little more planning, both for the surgery and for the journey.",
+      },
+      { type: "h2", text: "Why blood sugar control matters before surgery" },
+      {
+        type: "p",
+        text: "UK perioperative guidance says poorly controlled blood sugar before surgery is a risk factor for infection, slow wound healing and longer hospital stays. It also notes that people with diabetes are readmitted after surgery more often. Good control lowers these risks, and that matters even more when you are far from home.",
+      },
+      {
+        type: "p",
+        text: "The same guideline asks family doctors to aim for an HbA1c below 69 mmol/mol (8.5%) before referring someone for planned surgery, where that is safe and practical. It also expects the HbA1c result to be from the three months before the operation. If your level is higher, a surgeon may suggest waiting until it improves. That is a sensible delay, not a rejection.",
+      },
+      { type: "h2", text: "What to share with the surgical team" },
+      {
+        type: "ul",
+        items: [
+          "Your latest HbA1c result and the date it was taken.",
+          "A full list of your medicines, with doses, including insulin, tablets and injections such as GLP-1 drugs.",
+          "Whether you use an insulin pump or a glucose sensor.",
+          "Any diabetes complications, such as kidney, eye, nerve or foot problems.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Raise these points early, ideally at a [video consultation](/blog/video-consultation-before-medical-travel) before you book flights. Some diabetes medicines are paused or changed around surgery. Your surgical and anaesthetic team should give you a written plan, agreed with your own doctor. Never stop or change a prescribed medicine on your own.",
+      },
+      {
+        type: "p",
+        text: "The UK guideline also recommends that people with diabetes are first on the operating list, ideally in the morning. This keeps the fasting time short. It is a fair thing to ask for.",
+      },
+      { type: "h2", text: "Packing insulin and supplies" },
+      {
+        type: "ul",
+        items: [
+          "Take two to three times the insulin, medicines and supplies you expect to need, as Diabetes UK suggests. A hospital stay or a delayed flight can stretch your trip.",
+          "Keep insulin, sensors, pump spares and hypo treatments in your hand luggage. The hold can get too cold, and bags can go missing.",
+          "Split supplies between two bags if you travel with a companion.",
+          "Carry a letter from your doctor listing your medicines and devices, plus a copy of a recent prescription.",
+          "Protect insulin from heat. Use a cool bag or a fridge, but never let it freeze. Do not use insulin that has changed colour or turned cloudy when it should be clear.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Our [packing checklist for India](/blog/what-to-pack-medical-trip-india) covers the rest of your bag.",
+      },
+      { type: "h2", text: "Long flights and time zones" },
+      {
+        type: "p",
+        text: "Flying east to India shortens your day. Diabetes UK says this generally means a temporary drop in insulin doses, while flying west lengthens the day and may raise them. There is no single rule. Before you travel, give your diabetes team your departure time, flight length and arrival time, and ask them for a dose plan. If you use a pump, ask which settings to change. Check your levels more often around take-off and landing.",
+      },
+      {
+        type: "p",
+        text: "Pack extra snacks in case of delays, and know your sick day rules in case you pick up a stomach bug.",
+      },
+      { type: "h2", text: "Recovery and the flight home" },
+      {
+        type: "p",
+        text: "After surgery, keep checking your blood sugar closely. Healing, pain and less movement can all push it up or down. Ask the hospital for copies of your records in English before you leave, as the CDC advises medical tourists to do. Bring them to your own doctor at home.",
+      },
+      {
+        type: "p",
+        text: "Travel after surgery also raises the risk of blood clots. Your surgeon should decide when it is safe for you to fly, based on your operation and your health.",
+      },
+      { type: "h2", text: "Insurance" },
+      {
+        type: "p",
+        text: "Make sure your travel insurance covers diabetes as a pre-existing condition. Read the terms carefully, and ask what it says about treatment abroad. If you would like help planning a trip around your health needs, you can [ask us for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Diabetes care before and after surgery is personal. Follow the plan agreed with your own doctor and your surgical team, and do not stop or change any prescribed medicine without their advice.",
+      },
+    ],
+    faq: [
+      {
+        q: "Can I have surgery in India if I have diabetes?",
+        a: "Often, yes. Many people with diabetes have planned surgery safely. Your surgeon will look at your blood sugar control, medicines and any complications first, and may suggest improving your HbA1c before the operation.",
+      },
+      {
+        q: "Should I pack insulin in my checked luggage?",
+        a: "No. Diabetes UK advises keeping insulin and other diabetes supplies in your hand luggage, because the hold can damage them and bags can be lost.",
+      },
+      {
+        q: "How do I adjust insulin when flying to India?",
+        a: "Flying east shortens the day, which usually means a temporary reduction in insulin. There is no single rule, so ask your diabetes team for a plan based on your flight times.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "Centre for Perioperative Care: Guideline for perioperative care for people with diabetes undergoing elective and emergency surgery (2023)",
+        url: "https://www.diabetes.org.uk/sites/default/files/2024-11/CPOC-DiabetesGuideline2023.pdf",
+      },
+      {
+        title: "Diabetes UK: Travelling with diabetes",
+        url: "https://www.diabetes.org.uk/living-with-diabetes/life-with-diabetes/travel",
+      },
+      {
+        title: "CDC Yellow Book: Medical tourism",
+        url: "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html",
+      },
+      {
+        title: "NHS: Living with type 1 diabetes",
+        url: "https://www.nhs.uk/conditions/type-1-diabetes/living-with/",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

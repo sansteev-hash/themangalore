@@ -8,6 +8,117 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "us-health-insurance-2027-premiums-treatment-india",
+    title:
+      "US health insurance costs rise again in 2027: is treatment in India worth a look?",
+    description:
+      "ACA marketplace premiums are up again for 2027. What the new figures mean for Americans weighing planned treatment in India, and the risks to weigh first.",
+    keywords: [
+      "ACA premiums 2027",
+      "medical tourism for Americans",
+      "affordable surgery abroad uninsured",
+      "treatment in India from USA",
+    ],
+    category: "Treatment costs",
+    published: "2026-12-25",
+    updated: "2026-12-25",
+    readingMinutes: 4,
+    summary:
+      "Benchmark ACA marketplace premiums rise by an average of 13% for 2027, after a bigger jump in 2026. For some Americans facing a planned operation, treatment abroad may be worth comparing. Here is what changed and how to decide carefully.",
+    body: [
+      {
+        type: "p",
+        text: "Many Americans who buy their own health insurance are paying more again. For people facing a planned operation, that raises a fair question: could treatment in India cost less overall? This guide sets out the latest figures and the trade-offs.",
+      },
+      { type: "h2", text: "What has changed for 2027" },
+      {
+        type: "ul",
+        items: [
+          "KFF reports that finalized benchmark silver premiums on the ACA marketplaces rise by an average of 13% for 2027: 11% in HealthCare.gov states and 16% in states that run their own marketplace.",
+          "This follows a larger rise for 2026. The Commonwealth Fund notes the average benchmark premium for a 40-year-old went from $497 a month in 2025 to $625 in 2026.",
+          "The enhanced premium tax credits that ran from 2021 to 2025 have expired. Analysts say healthier people dropped cover, leaving a sicker and costlier pool.",
+          "Choice is shrinking in places. As of late October, KFF counted 11 insurers leaving at least one state for 2027.",
+          "Fewer people are covered. KFF says individual-market enrollment had fallen 18% by June 2026, and the Congressional Budget Office projects marketplace enrollment of 13.1 million in 2027, down from 22.4 million in 2025.",
+        ],
+      },
+      {
+        type: "p",
+        text: "These are averages. Your own premium depends on your state, age, income and plan. KFF also stresses that most marketplace enrollees still get a subsidy, so check your own numbers before drawing conclusions.",
+      },
+      { type: "h2", text: "Who might look at treatment abroad" },
+      {
+        type: "p",
+        text: "Higher premiums push some people toward cheaper plans with higher deductibles, or toward no cover at all. Analysts at the Commonwealth Fund expect some consumers to make exactly that trade. If you then need a planned, non-urgent procedure, such as a joint replacement or dental work, the bill can fall largely on you.",
+      },
+      {
+        type: "p",
+        text: "That is when people compare prices abroad. India is one of the main destinations. Tourism ministry figures reported by TravTalk India show more than 520,000 foreign visitors came for medical treatment between January and October 2026, already above the roughly 506,000 recorded for all of 2025. For indicative prices, see our guides to [knee replacement costs](/blog/knee-replacement-cost-india) and [costs across destinations](/blog/medical-tourism-costs-india-thailand-turkey-mexico).",
+      },
+      { type: "h2", text: "Do the full sum, not just the hospital quote" },
+      {
+        type: "ol",
+        items: [
+          "Get your US numbers first: your deductible, out-of-pocket limit and what your plan would pay for the same procedure at home.",
+          "Add travel costs: flights for you and a companion, a visa, and several weeks of accommodation and food during recovery.",
+          "Ask what the overseas quote includes: surgeon, anaesthesia, implants, tests, room type, medicines and physiotherapy.",
+          "Budget for follow-up at home. Stitches, scans or physiotherapy after you return may still cost you money.",
+          "Check insurance. Ask your US insurer whether it covers anything abroad or problems after you come home, and look at [medical travel insurance](/blog/medical-tourism-insurance) for complications.",
+        ],
+      },
+      { type: "h2", text: "Weigh the risks honestly" },
+      {
+        type: "p",
+        text: "A lower price is only worth it if the care is safe. Choose an accredited hospital, speak with the surgeon by video before you book, and get every medical record in English to take home. Long flights soon after surgery raise the risk of blood clots, so your surgeon should decide when you fly. If something goes wrong after you return, your local doctors will need to pick up your care. Read our guide to [medical tourism risks](/blog/medical-tourism-risks-how-to-reduce) before you commit.",
+      },
+      {
+        type: "p",
+        text: "Treatment abroad is not right for everyone. Emergencies, complex cancer care that needs months of follow-up, and people who are too unwell to travel are usually better treated close to home. Talk it through with your own doctor first.",
+      },
+      {
+        type: "p",
+        text: "If you want a like-for-like comparison, Tideveda can gather [a free, itemised quote](/#contact) from accredited hospitals in Mangaluru so you can set it against your US costs.",
+      },
+      {
+        type: "note",
+        text: "General information, not medical, insurance or financial advice. Premium figures are averages from the sources below; your costs will differ. Talk to your own doctor before deciding on treatment abroad, and keep taking any medicines you have been prescribed.",
+      },
+    ],
+    faq: [
+      {
+        q: "How much are ACA premiums going up in 2027?",
+        a: "KFF reports an average rise of 13% in finalized benchmark silver premiums for 2027: 11% in HealthCare.gov states and 16% in state-run marketplaces. Your own change depends on your state, age, income and plan.",
+      },
+      {
+        q: "Is it cheaper to have surgery in India than in the US?",
+        a: "Hospital prices in India are often much lower, but you need to add flights, a stay of several weeks, a companion's costs and follow-up care at home. Compare the full total with what you would pay in the US under your own plan.",
+      },
+    ],
+    sources: [
+      {
+        title: "KFF: 9 things to watch for the 2027 ACA open enrollment period",
+        url: "https://www.kff.org/affordable-care-act/9-things-to-watch-for-the-2027-aca-open-enrollment-period/",
+      },
+      {
+        title: "Commonwealth Fund: More ACA premium spikes come 2027",
+        url: "https://www.commonwealthfund.org/blog/2026/more-aca-premium-spikes-come-2027-amid-federal-policy-changes",
+      },
+      {
+        title: "Healio: ACA premiums are rising 13% in 2027",
+        url: "https://www.healio.com/news/primary-care/20261211/aca-premiums-are-rising-13-in-2027-what-providers-need-to-know",
+      },
+      {
+        title:
+          "PBS NewsHour (AP): Obamacare premiums likely to surge again in 2027",
+        url: "https://www.pbs.org/newshour/health/obamacare-premiums-surged-this-year-a-new-analysis-shows-its-likely-to-happen-again-in-2027",
+      },
+      {
+        title:
+          "TravTalk India: Medical tourist arrivals touch 5.2 lakh in 10 months",
+        url: "https://travtalkindia.com/indias-medical-tourist-arrivals-cross-2025-numbers-touch-5-2-lakh-in-10-months/",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

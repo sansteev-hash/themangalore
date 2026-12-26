@@ -8,6 +8,124 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "cosmetic-surgery-abroad-safety",
+    title: "Cosmetic surgery abroad: what the latest safety data shows",
+    description:
+      "New CDC and UK research on complications after cosmetic surgery abroad, and practical checks to make before you book a procedure in India or elsewhere.",
+    keywords: [
+      "cosmetic surgery abroad safety",
+      "cosmetic surgery India risks",
+      "plastic surgery abroad complications",
+      "is cosmetic surgery abroad safe",
+    ],
+    category: "Travel",
+    published: "2026-12-26",
+    updated: "2026-12-26",
+    readingMinutes: 5,
+    summary:
+      "Studies from the CDC and UK researchers in 2026 show that infections and serious complications after cosmetic surgery abroad are real and costly. Here is what they found and how to lower your risk.",
+    body: [
+      {
+        type: "p",
+        text: "Cosmetic surgery is one of the most common reasons people travel for treatment. Lower prices are the main draw. But two studies published in 2026 are a useful reminder that a cheap operation can become an expensive problem when it goes wrong far from home.",
+      },
+      { type: "h2", text: "What the CDC found" },
+      {
+        type: "p",
+        text: "In June 2026, the US Centers for Disease Control and Prevention (CDC) published a review of its consultations from 2014 to 2024 on complications in US residents who had travelled for cosmetic procedures. It covered 21 reports involving about 145 patients.",
+      },
+      {
+        type: "ul",
+        items: [
+          "20 of the reports involved infections after surgery.",
+          "In 12, the infection was a suspected or confirmed nontuberculous mycobacteria (NTM) infection. These slow-growing bacteria are hard to treat.",
+          "Four of the reports involved patient deaths.",
+          "Inspections in two investigations found serious gaps in cleaning, hand hygiene and the sterilising of surgical instruments.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The CDC's advice is simple: understand the risks and talk to your own healthcare professional before you travel. Researchers also noted that outbreaks like these are probably underreported.",
+      },
+      { type: "h2", text: "What UK research found" },
+      {
+        type: "p",
+        text: "A study in BMJ Open, reported in January 2026, looked at 655 patients treated by the NHS for complications after operations abroad between 2011 and 2024. At least 53% had moderate to severe complications. Treating each patient cost the NHS between about £1,058 and £19,549, and some stayed in hospital for up to 49 days. Most of the patients had travelled to Turkey, and weight-loss surgery was among the procedures studied.",
+      },
+      {
+        type: "p",
+        text: "The UK's travel health service also warns that the cosmetic and medical travel industry is largely unregulated, and that advice from a travel agent or administrator is no substitute for a doctor's.",
+      },
+      { type: "h2", text: "Checks to make before you book" },
+      {
+        type: "ol",
+        items: [
+          "Talk to your own doctor first, before you pay anything. Ask whether the procedure suits your health and what aftercare you will need at home.",
+          "Speak to the surgeon who will operate, by phone or video. Ask about their specialist training and how many of these operations they do.",
+          "Ask how the hospital sterilises instruments and controls infection, and whether single-use items are ever re-used.",
+          "Check the hospital's accreditation. In India, look for NABH or JCI. Our guide to [NABH and JCI](/blog/nabh-vs-jci-accreditation) explains the difference.",
+          "Get a written agreement that says what is included, what happens if there is a complication, and who pays for further treatment.",
+          "Buy insurance that covers complications and medical evacuation. A UK GHIC or EHIC does not cover planned treatment abroad.",
+          "Bring a companion who can speak up for you, and plan enough recovery time before you fly. Your surgeon should decide when it is safe to travel home.",
+        ],
+      },
+      { type: "h2", text: "Warning signs" },
+      {
+        type: "ul",
+        items: [
+          "Prices far below every other quote, or pressure to book quickly.",
+          "No chance to speak with the surgeon before you arrive.",
+          "Several procedures squeezed into one short trip.",
+          "Vague answers about aftercare or what happens if something goes wrong.",
+        ],
+      },
+      { type: "h2", text: "After you get home" },
+      {
+        type: "p",
+        text: "Keep copies of your operation notes and discharge summary, and share them with your own doctor. Some infections, including NTM, are slow-growing and may not show up straight away. Seek medical help quickly if a wound becomes red, swollen, painful or starts to leak, or if you develop a fever.",
+      },
+      {
+        type: "p",
+        text: "For a wider view, read our guide to [medical tourism risks](/blog/medical-tourism-risks-how-to-reduce). If you would like help comparing accredited options and planning aftercare, you can [ask us for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Talk to your own doctor before deciding on any cosmetic procedure, and follow your surgeon's advice on recovery and when to fly.",
+      },
+    ],
+    faq: [
+      {
+        q: "Is cosmetic surgery abroad safe?",
+        a: "It can be, but the risks are real. CDC and UK studies in 2026 found infections and serious complications after travel for cosmetic surgery. Choosing an accredited hospital, speaking with the surgeon first and planning aftercare all help lower the risk.",
+      },
+      {
+        q: "Will my travel insurance cover complications?",
+        a: "Usually not unless you buy a policy that specifically covers planned treatment and its complications. A UK GHIC or EHIC does not cover planned treatment abroad.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "CDC: Adverse outcomes linked to travel-related cosmetic procedures (June 2026)",
+        url: "https://www.cdc.gov/media/releases/2026/cdc-highlights-adverse-outcomes-linked-to-travel-related-cosmetic-procedures.html",
+      },
+      {
+        title:
+          "CIDRAP: Traveling for cosmetic procedures can lead to complications",
+        url: "https://www.cidrap.umn.edu/misc-emerging-topics/traveling-cosmetic-procedures-can-lead-complications",
+      },
+      {
+        title:
+          "ITIJ: Surgical tourism complications cost NHS up to £20,000 per patient",
+        url: "https://www.itij.com/latest/news/surgical-tourism-complications-cost-nhs-ps20000-patient",
+      },
+      {
+        title: "TravelHealthPro (UK): Travelling for treatment",
+        url: "https://travelhealthpro.org.uk/factsheet/59/medical-tourism",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

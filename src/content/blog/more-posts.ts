@@ -8,6 +8,132 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "cosmetic-surgery-abroad-safety",
+    title:
+      "Cosmetic surgery abroad: what the latest safety warnings mean for you",
+    description:
+      "US and UK health authorities warn about infections after cosmetic surgery abroad. What they found, and the safety checks to make before you book.",
+    keywords: [
+      "cosmetic surgery abroad safety",
+      "cosmetic surgery India safety",
+      "plastic surgery abroad risks",
+      "infection after cosmetic surgery abroad",
+    ],
+    category: "Travel",
+    published: "2026-12-28",
+    updated: "2026-12-28",
+    readingMinutes: 5,
+    summary:
+      "A 2026 CDC review linked cosmetic procedures done on trips to serious infections and some deaths. Cosmetic surgery abroad can be done safely, but only with careful checks. Here is what the warnings say and what to ask before you book.",
+    body: [
+      {
+        type: "p",
+        text: "More people than ever are travelling to India for treatment. Ministry of Tourism figures show over 5.2 lakh (520,000) foreign arrivals for medical care between January and October 2026. That is already more than the 5.06 lakh recorded in the whole of 2025.",
+      },
+      {
+        type: "p",
+        text: "Cosmetic surgery is part of that picture. It is also the area where health authorities have raised the most concern. If you are thinking about a tummy tuck, liposuction, a breast procedure or a facelift abroad, it helps to know what the warnings actually say.",
+      },
+      { type: "h2", text: "What did the CDC find?" },
+      {
+        type: "p",
+        text: "In June 2026 the US Centers for Disease Control and Prevention (CDC) published a review of complications after cosmetic procedures. It looked at reports from 2014 to 2024, covering care done both inside and outside the US.",
+      },
+      {
+        type: "ul",
+        items: [
+          "21 reports involved about 145 patients with harmful outcomes.",
+          "20 consultations were about infections after surgery. In 12, the cause was suspected or confirmed nontuberculous mycobacteria (NTM), a slow-growing germ.",
+          "Four consultations involved patient deaths.",
+          "Inspections found gaps in cleaning, hand hygiene, protective equipment and the cleaning of surgical tools.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Reporting on the study noted that NTM is often linked to contaminated water or ice during procedures. These infections can appear weeks after you get home, when your surgeon is far away.",
+      },
+      { type: "h2", text: "What do UK authorities say?" },
+      {
+        type: "p",
+        text: "The UK's travel health service (NaTHNaC, part of the UK Health Security Agency) estimates that about 348,000 UK residents travelled abroad for treatment in 2022. It notes that the Foreign Office knew of six British nationals who died in Turkey in 2023 after procedures.",
+      },
+      {
+        type: "p",
+        text: "The British Association of Aesthetic Plastic Surgeons goes further and advises against travelling abroad for any surgery. That is a fair view to weigh. The rest of this guide is for people who still decide to travel.",
+      },
+      { type: "h2", text: "Safety checks before you book" },
+      {
+        type: "ol",
+        items: [
+          "Talk to your own doctor first. Ask whether the procedure suits you and who will look after you if something goes wrong at home.",
+          "Speak directly to the surgeon who will operate. UK guidance is clear that advice from an agent or administrator is not enough. That includes facilitators like us.",
+          "Check qualifications yourself. Ask for the surgeon's registration and specialist training, and how often they do this exact procedure.",
+          "Check the facility. Ask whether the hospital holds national or international accreditation, such as [NABH or JCI](/blog/nabh-vs-jci-accreditation), and whether the operating theatre and anaesthesia team are hospital-grade.",
+          "Ask about infection control: how instruments are sterilised, whether anything is reused, and what water is used in the theatre.",
+          "Do not combine too many procedures in one trip. Ask the surgeon what is safe for you.",
+          "Take someone with you. A US surgeon's advice is to never travel alone for a procedure abroad.",
+        ],
+      },
+      { type: "h2", text: "Plan the recovery, not just the operation" },
+      {
+        type: "ul",
+        items: [
+          "Stay long enough for check-ups and stitch removal. Your surgeon should tell you how long, and when you can fly. Read more about [flying after surgery](/blog/flying-after-surgery-blood-clots).",
+          "Get written notes: what was done, any implants used, and your medicines. Your doctor at home will need them.",
+          "Check your insurance. Complications abroad may not be covered, and legal options for negligence can be limited.",
+          "Know the warning signs of infection: redness, swelling, discharge, fever or a wound that will not heal. See a doctor quickly, and mention that you had surgery abroad.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you would like help checking a hospital or planning a safe recovery stay in Mangaluru, you can [ask us for a free quote](/#contact). We will put you in touch with the treating surgeon directly.",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Cosmetic surgery carries real risks wherever it is done. Discuss your plans with your own doctor before you book, and follow your surgeon's advice on recovery and flying.",
+      },
+    ],
+    faq: [
+      {
+        q: "Is cosmetic surgery in India safe?",
+        a: "It can be, at an accredited hospital with a qualified surgeon and good infection control. Risk never drops to zero, so check the surgeon and the facility yourself and talk to your own doctor first.",
+      },
+      {
+        q: "What infection risks should I know about?",
+        a: "US health authorities have linked cosmetic surgery trips to infections such as nontuberculous mycobacteria. These can show up weeks after you return, so watch your wounds and see a doctor quickly if anything changes.",
+      },
+      {
+        q: "When can I fly home after cosmetic surgery?",
+        a: "It depends on the procedure and on you. Your surgeon should decide, after a final check-up.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "CDC: Adverse outcomes linked to travel-related cosmetic procedures (June 2026)",
+        url: "https://www.cdc.gov/media/releases/2026/cdc-highlights-adverse-outcomes-linked-to-travel-related-cosmetic-procedures.html",
+      },
+      {
+        title:
+          "CIDRAP: Traveling for cosmetic procedures can lead to complications",
+        url: "https://www.cidrap.umn.edu/misc-emerging-topics/traveling-cosmetic-procedures-can-lead-complications",
+      },
+      {
+        title: "NaTHNaC (UKHSA): Travelling for treatment (medical tourism)",
+        url: "https://travelhealthpro.org.uk/factsheets/travelling-for-treatment-medical-tourism",
+      },
+      {
+        title: "Henry Ford Health: What are the risks of medical tourism?",
+        url: "https://www.henryford.com/blog/2026/12/what-risks-medical-tourism",
+      },
+      {
+        title:
+          "Trav Talk: India's medical tourist arrivals touch 5.2 lakh in 10 months",
+        url: "https://travtalkindia.com/indias-medical-tourist-arrivals-cross-2025-numbers-touch-5-2-lakh-in-10-months/",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

@@ -8,6 +8,132 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "weight-loss-surgery-abroad-safety",
+    title: "Weight-loss surgery abroad: safety, costs and aftercare in India",
+    description:
+      "Thinking of a gastric sleeve or bypass abroad? What UK research found about complications, indicative costs in India, and how to plan follow-up care.",
+    keywords: [
+      "bariatric surgery abroad",
+      "gastric sleeve India cost",
+      "weight loss surgery abroad safety",
+      "bariatric surgery India for foreigners",
+    ],
+    category: "Treatment costs",
+    published: "2026-12-29",
+    updated: "2026-12-29",
+    readingMinutes: 5,
+    summary:
+      "Weight-loss surgery can change lives, but it needs long-term follow-up. A 2026 UK review found many patients came home with serious complications. Here is how to weigh costs and plan safely.",
+    body: [
+      {
+        type: "p",
+        text: "Weight-loss (bariatric) surgery makes the stomach smaller, or reroutes the gut, so you feel full sooner. The most common types are the gastric sleeve and the gastric bypass. Long waits and high private prices lead many people to look abroad. That can work well, but this is not a one-off operation. It needs years of support afterwards.",
+      },
+      { type: "h2", text: "What UK researchers found" },
+      {
+        type: "p",
+        text: "In January 2026, a rapid review in BMJ Open looked at UK patients who needed NHS care after elective surgery abroad. It pulled together 37 studies covering 655 patients treated between 2011 and 2024. Of these, 385 had weight-loss surgery and 265 had cosmetic surgery. The gastric sleeve was the most common weight-loss operation.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Where details were reported, at least 53% of patients had moderate to severe complications.",
+          "People treated for complications after weight-loss surgery stayed in an NHS hospital for just over 17 days on average, and up to 45 days.",
+          "Reported costs to the NHS ranged from about £1,058 to £19,549 per patient (2024 prices), across all types of surgery in the review.",
+          "Patients had travelled to 29 countries. Turkey was the most common, at 61%.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The authors say the evidence is low certainty and probably undercounts costs. Still, the message is clear. Problems can show up after you are home, and someone has to treat them.",
+      },
+      { type: "h2", text: "Are you a candidate?" },
+      {
+        type: "p",
+        text: "The NHS offers weight-loss surgery to people with a BMI of 40 or more, or 35 to 40 with a condition that weight loss may improve, such as diabetes or high blood pressure. For people of South Asian, Chinese, other Asian, Middle Eastern, Black African or African-Caribbean family background, it may be considered at a lower BMI. You must also agree to lasting lifestyle changes and regular check-ups. A good surgeon abroad should assess you against similar standards and say no when surgery is not right for you.",
+      },
+      { type: "h2", text: "Indicative costs" },
+      {
+        type: "table",
+        caption:
+          "Indicative price for a gastric sleeve, treatment only (2026 price guide)",
+        head: ["Where", "Indicative price (US$)"],
+        rows: [
+          ["United States", "about 15,000–25,000"],
+          ["United Kingdom, private", "about 10,000–18,000"],
+          ["India", "about 3,500–6,500"],
+        ],
+      },
+      {
+        type: "p",
+        text: "These are planning figures, not quotes. A typical package covers the surgeon, hospital, anaesthesia, standard tests and care during your stay. Extra nights, extra medicines and the treatment of complications are usually not included. Price guides suggest two to four days in hospital and at least 10 to 14 days in the country before flying home. Your surgeon decides when you are fit to fly; see our guide to [flying after surgery](/blog/flying-after-surgery-blood-clots).",
+      },
+      { type: "h2", text: "Plan the aftercare before you book" },
+      {
+        type: "p",
+        text: "The British Obesity and Metabolic Surgery Society, quoted by the UK's TravelHealthPro service, says patients need specialist long-term support, with lifelong annual reviews. NICE recommends two years of specialist team follow-up. But at least one NHS area says this is not routinely provided on the NHS after self-funded surgery abroad. Emergency care is still available.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Talk to your own GP or specialist before you book.",
+          "Get a written agreement that covers aftercare, discharge medicines, a longer stay if needed and follow-up by video.",
+          "Check the hospital's accreditation; see [NABH and JCI explained](/blog/nabh-vs-jci-accreditation).",
+          "Buy insurance that covers complications and medical evacuation. A UK GHIC or EHIC does not cover planned treatment.",
+          "Take home copies of every record: the operation note, scans, test results and your medicine list.",
+          "Ask how the team will support diet, supplements and blood tests in the months after surgery.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Tideveda can help you compare accredited options and set up video follow-up before you travel. [Ask for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Weight-loss surgery is a major operation. Decide with your own doctor and a qualified bariatric surgeon, and keep taking any medicines you have been prescribed unless they tell you otherwise.",
+      },
+    ],
+    faq: [
+      {
+        q: "How long should I stay in India after a gastric sleeve?",
+        a: "Price guides suggest two to four days in hospital and at least 10 to 14 days in the country. Your surgeon makes the final call on when you can fly.",
+      },
+      {
+        q: "Will the NHS look after me after surgery abroad?",
+        a: "Emergency NHS care is still available. Planned specialist follow-up after self-funded surgery may not be, so arrange long-term follow-up with your surgical team before you go.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "BMJ Group: Complications of medical tourism may cost NHS up to £20,000 per patient (January 2026)",
+        url: "https://bmjgroup.com/postoperative-complications-of-medical-tourism-may-cost-nhs-up-to-20000-patient/",
+      },
+      {
+        title:
+          "Cardiff University: NHS faces high costs from patients seeking elective surgery abroad",
+        url: "https://www.cardiff.ac.uk/news/view/3021172-nhs-faces-high-costs-from-patients-seeking-elective-surgery-abroad",
+      },
+      {
+        title: "NHS: Why weight loss surgery is done",
+        url: "https://www.nhs.uk/conditions/weight-loss-surgery/who-can-have-it/",
+      },
+      {
+        title: "TravelHealthPro (UK): Travelling for treatment",
+        url: "https://travelhealthpro.org.uk/factsheets/travelling-for-treatment-medical-tourism",
+      },
+      {
+        title:
+          "NHS Bath and North East Somerset, Swindon and Wiltshire: Support after self-funded weight-loss treatment",
+        url: "https://bsw.icb.nhs.uk/information-for-patients-on-nhs-support-following-self-funded-weight-loss-treatment/",
+      },
+      {
+        title: "Better by MTA: Gastric sleeve cost in India, 2026 guide",
+        url: "https://www.better.medicaltourism.com/article/gastric-sleeve-cost-in-india-complete-cost-guide",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

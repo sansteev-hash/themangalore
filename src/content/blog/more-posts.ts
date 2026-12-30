@@ -8,6 +8,153 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "compare-hospital-quotes-india",
+    title:
+      "Comparing hospital quotes in India: what a treatment package should include",
+    description:
+      "How to read and compare treatment quotes from Indian hospitals: what a package covers, the extra costs to ask about, and what to get in writing.",
+    keywords: [
+      "hospital package price India",
+      "medical tourism quote comparison",
+      "treatment cost estimate India hidden costs",
+      "India medical tourism price transparency",
+    ],
+    category: "Treatment costs",
+    published: "2026-12-30",
+    updated: "2026-12-30",
+    readingMinutes: 5,
+    summary:
+      "A parliamentary committee in India has named opaque pricing as a barrier for foreign patients. Until any reforms arrive, here is how to read a hospital quote, spot what is missing and compare like with like.",
+    body: [
+      {
+        type: "p",
+        text: "Most people planning treatment in India collect two or three quotes before they decide. The totals often look very different. Usually that is because each quote covers different things, not because one hospital is much cheaper. This guide explains how to line them up fairly.",
+      },
+      { type: "h2", text: "Why this matters now" },
+      {
+        type: "p",
+        text: "On 29 December 2026, a committee of India's Parliament (the Committee on Estimates) presented a report on medical value travel in the Lok Sabha. It listed opaque pricing and weak grievance systems among the problems foreign patients face. It recommended showing indicative treatment prices on a national medical travel portal, making hospital packages public, and setting up a multilingual complaints system covering treatment, pricing and immigration.",
+      },
+      {
+        type: "p",
+        text: "These are recommendations, not new rules. The government has not yet said which it will adopt. Demand keeps growing in the meantime: official figures show more than 5.2 lakh (520,000) foreign arrivals for medical purposes from January to October 2026, already above the 2025 total of about 5.06 lakh.",
+      },
+      { type: "h2", text: "What a package price usually covers" },
+      {
+        type: "p",
+        text: "Indian hospitals often quote a fixed package for planned operations. A typical package covers the operation, a set number of days in a named room type, routine tests and medicines during the stay, and standard nursing. Always ask for the list in writing, because the details vary between hospitals.",
+      },
+      { type: "h2", text: "What is often left out" },
+      {
+        type: "ul",
+        items: [
+          "Tests before admission, if your scans are old or incomplete.",
+          "Implants or devices of a higher grade than the one in the package.",
+          "Extra days in hospital, or a stay in intensive care.",
+          "Treatment of complications, and any second procedure.",
+          "Medicines to take home, physiotherapy and dressing changes after discharge.",
+          "Follow-up visits. The US CDC notes that some providers abroad charge substantial fees for follow-up care on top of the base cost.",
+          "Your companion's meals, a room upgrade, flights, hotel and local transport.",
+        ],
+      },
+      { type: "h2", text: "How to compare quotes side by side" },
+      {
+        type: "ol",
+        items: [
+          "Send every hospital the same medical records, so each quote is based on the same facts.",
+          "Ask each one for the same itemised list: procedure, implant type, room type, days included and post-discharge care.",
+          "Ask how much an extra day costs, and what happens to the price if there is a complication.",
+          "Check whether the quote is a fixed package or an estimate that can change after admission.",
+          "Ask which currency you will pay in, how payment is taken and what deposit is needed.",
+          "Add your own costs (travel, stay and recovery time) before you compare totals.",
+        ],
+      },
+      {
+        type: "table",
+        caption: "A simple checklist for each quote",
+        head: ["Question", "Why it matters"],
+        rows: [
+          [
+            "Which implant or device brand and grade?",
+            "It can change the price a lot",
+          ],
+          [
+            "How many hospital days are included?",
+            "Extra days are charged separately",
+          ],
+          [
+            "Is ICU care included, and for how long?",
+            "It is one of the costliest add-ons",
+          ],
+          [
+            "Who pays if a complication needs more care?",
+            "This is the biggest financial risk",
+          ],
+          [
+            "Are follow-up visits and physiotherapy included?",
+            "Recovery care is often extra",
+          ],
+        ],
+      },
+      { type: "h2", text: "Get it in writing" },
+      {
+        type: "p",
+        text: "The UK's TravelHealthPro service advises getting a written contract from the clinic or hospital. It should say who pays for all costs, including further treatment, aftercare, a longer stay and medicines at discharge. It also says medical advice should come from a clinician, not a sales team or administrator.",
+      },
+      {
+        type: "p",
+        text: "Be realistic about what happens if things go wrong. The CDC warns that patients treated abroad may not have the same legal recourse as at home. TravelHealthPro adds that legal help can be hard to reach in some countries. Insurance that covers complications and medical evacuation is worth checking; see our guide to [medical tourism insurance](/blog/medical-tourism-insurance).",
+      },
+      { type: "h2", text: "A cheaper quote is not always better" },
+      {
+        type: "p",
+        text: "Price is only one part of the decision. Check the hospital's accreditation (see [NABH vs JCI](/blog/nabh-vs-jci-accreditation)), the surgeon's experience with your procedure and how aftercare will work once you are home. A slightly higher quote that includes more may cost less in the end.",
+      },
+      {
+        type: "p",
+        text: "If you would like help comparing estimates, you can [ask us for a free quote](/#contact). We will set out what each option includes so you can compare them fairly.",
+      },
+      {
+        type: "note",
+        text: "General information, not medical or financial advice. Prices and what packages include vary by hospital and patient. Talk to your own doctor about whether a treatment, and travel for it, is right for you.",
+      },
+    ],
+    faq: [
+      {
+        q: "Are hospital prices in India fixed?",
+        a: "Many hospitals offer fixed packages for planned operations, but the package only covers what it lists. Extra days, complications and higher-grade implants are usually charged on top. Ask whether your quote is a fixed package or an estimate.",
+      },
+      {
+        q: "Has India made hospitals publish their prices?",
+        a: "Not yet. In December 2026 a parliamentary committee recommended showing indicative prices on a national portal and making hospital packages public. These are recommendations; the government has not yet announced which it will adopt.",
+      },
+      {
+        q: "What is the biggest hidden cost?",
+        a: "Usually complications or a longer stay than planned. Ask each hospital in writing who pays if you need more care, and check what your insurance covers.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "The Indian Express (reprint): India eyes global medical tourism boom, set to fix hospital pricing, visas and patient safety",
+        url: "https://kiosknews.app/article/8641014e7e61dbb8",
+      },
+      {
+        title:
+          "PIB: First meeting of reconstituted National Medical and Wellness Tourism Promotion Board (Dec 2026)",
+        url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2345340",
+      },
+      {
+        title: "CDC Yellow Book 2026: Medical tourism",
+        url: "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html",
+      },
+      {
+        title: "TravelHealthPro (UK): Travelling for treatment",
+        url: "https://travelhealthpro.org.uk/factsheet/59/medical-tourism",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

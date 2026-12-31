@@ -8,6 +8,140 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "india-parliament-panel-medical-travel-2026",
+    title:
+      "India's parliamentary panel on medical travel: what it means for patients",
+    description:
+      "A December 2026 report by India's Committee on Estimates asks for clearer prices, a grievance channel and portable insurance for foreign patients.",
+    keywords: [
+      "India medical value travel report 2026",
+      "Heal in India parliamentary committee",
+      "India medical tourism price transparency",
+      "India medical visa one year multiple entry",
+    ],
+    category: "Travel",
+    published: "2026-12-31",
+    updated: "2026-12-31",
+    readingMinutes: 5,
+    summary:
+      "An Indian parliamentary committee has called for one lead ministry, published hospital packages, a grievance system and cross-border insurance for international patients. These are proposals, not rules yet. Here is what they mean, and what you can do today.",
+    body: [
+      {
+        type: "p",
+        text: "At the end of December 2026, India's Parliamentary Committee on Estimates tabled a report in the Lok Sabha on medical value travel and the government's Heal in India programme. It looks at how the country serves patients who come from abroad for treatment. Its findings are frank, and several of them touch problems that patients raise with us all the time.",
+      },
+      { type: "h2", text: "What the committee found" },
+      {
+        type: "ul",
+        items: [
+          "Responsibility is split. Several ministries share the work, and no single body leads it.",
+          "The national board for medical and wellness tourism, set up in 2015, has met only five times, and held no structured or physical meeting between December 2020 and its recent reconstitution.",
+          "Heal in India has no dedicated budget. The health ministry told the committee it sought no funds for it for 2026-27.",
+          "Some unofficial websites use the Heal in India name, which can confuse patients looking for official information.",
+        ],
+      },
+      { type: "h2", text: "What it recommends" },
+      {
+        type: "ul",
+        items: [
+          "The health ministry should lead on medical treatment, and the Ayush ministry on wellness travel such as Ayurveda and yoga.",
+          "One national portal, with hospital packages and rates shown openly.",
+          "A central grievance mechanism for international patients.",
+          "A time-bound plan, led by India's insurance regulator (IRDAI), so foreign insurers can work directly with NABH- and JCI-accredited hospitals.",
+          "Mutual recognition between the NABH and JCI accreditation systems.",
+          "Official language that speaks of medical value travel and wellness travel, rather than tourism.",
+        ],
+      },
+      {
+        type: "p",
+        text: "These are recommendations. The government still has to respond, and nothing in the report changes how hospitals price or treat patients today.",
+      },
+      { type: "h2", text: "Why price clarity matters to you" },
+      {
+        type: "p",
+        text: "A separate ThePrint report, published the same week, describes a common frustration. People in the sector told it that a hospital's revised estimate can end up 50–100% above the first quote once a patient has been examined in person. Sometimes there is a good clinical reason. But a quote that moves after you have flown in is hard to plan around. The same report noted that many patients still rely on unregulated facilitators.",
+      },
+      {
+        type: "p",
+        text: "Until published packages exist, you can protect yourself:",
+      },
+      {
+        type: "ol",
+        items: [
+          "Ask for an itemised written estimate: surgery, implants, room, tests, medicines and physiotherapy.",
+          "Ask what could make the price change, and roughly by how much.",
+          "Send complete reports and scans before you travel, so the doctor's plan rests on real information.",
+          "Check the hospital's accreditation yourself. Our [NABH vs JCI guide](/blog/nabh-vs-jci-accreditation) explains what each one means.",
+          "Choose a facilitator who is open about fees. See our [10-point facilitator checklist](/blog/how-to-choose-medical-tourism-facilitator).",
+        ],
+      },
+      { type: "h2", text: "Visas are changing too" },
+      {
+        type: "p",
+        text: "In November 2026, India's Ministry of Home Affairs said it was cutting the number of main visa categories from 13 to 9. Under the new framework, medical visas for conventional treatment (M-1) and for AYUSH treatment (M-3), including the electronic versions, are generally to be granted for one year with multiple entries. Attendants get matching M-2 and M-4 visas. The ministry said visas under the new system were expected to be issued by the end of 2026, after its IT systems are updated.",
+      },
+      {
+        type: "p",
+        text: "During the changeover, rules on the official portal are the ones that count. Read our [e-Medical visa guide](/blog/india-e-medical-visa-guide) for the steps, and check the official Indian e-Visa site before you apply.",
+      },
+      { type: "h2", text: "Our view" },
+      {
+        type: "p",
+        text: "The report points in the right direction: clearer prices, one place to complain and insurance that travels with you. It will take time to put into practice. In the meantime, the safest approach is the same as before. Get written quotes, check accreditation, keep copies of your records and agree your follow-up care before you leave home. If you would like an itemised estimate, you can [ask us for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical, legal or immigration advice. Policies may change. Talk to your own doctor about your treatment, and check visa rules on official government sites before you travel.",
+      },
+    ],
+    faq: [
+      {
+        q: "Has India started publishing fixed hospital prices for foreign patients?",
+        a: "Not yet. A parliamentary committee recommended that hospital packages and rates be shown on one national platform, but the government has not yet put this in place.",
+      },
+      {
+        q: "Will my home insurance cover treatment in India?",
+        a: "Usually only if your policy says so. The committee asked India's insurance regulator to plan cross-border cover with foreign insurers, but that is a proposal. Check your own policy in writing before you travel.",
+      },
+      {
+        q: "How long is an Indian medical visa valid?",
+        a: "Under the new framework announced in November 2026, medical visas are generally to be granted for one year with multiple entries. Check the official e-Visa portal for the rules in force when you apply.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "Business Standard: Parl panel seeks global health insurance portability under Heal in India (29 Dec 2026)",
+        url: "https://www.business-standard.com/industry/news/parl-panel-seeks-global-health-insurance-portability-under-heal-in-india-126122901055_1.html",
+      },
+      {
+        title:
+          "Medical Buyer (PTI): Parliamentary panel flags fragmentation in India's medical value travel (30 Dec 2026)",
+        url: "https://medicalbuyer.co.in/parliamentary-panel-flags-fragmentation-of-institutional-responsibility-in-indias-mvt/",
+      },
+      {
+        title:
+          "The Morning Voice: Parliamentary panel calls for overhaul of medical value travel governance",
+        url: "https://tmv.in/article/parliamentary-panel-calls-for-overhaul-of-indias-medical-value-travel-governance",
+      },
+      {
+        title:
+          "Medical Buyer (ThePrint): Opaque treatment costs, weak aftercare spoil medical tourism image",
+        url: "https://medicalbuyer.co.in/opaque-treatment-costs-weak-aftercare-spoil-medical-tourism-image/",
+      },
+      {
+        title:
+          "Business Standard: India cuts visa categories to 9 (12 Nov 2026)",
+        url: "https://www.business-standard.com/immigration/india-cuts-visa-categories-to-9-trims-application-fields-by-up-to-70-126111200301_1.html",
+      },
+      {
+        title:
+          "News On AIR: India cuts visa categories from 13 to 9 (12 Nov 2026)",
+        url: "https://newsonair.gov.in/india-cuts-visa-categories-from-13-to-9-application-form-fields-reduced-by-up-to-70/",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

@@ -8,6 +8,115 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "india-medical-tourism-reforms-patients-2027",
+    title:
+      "India's medical tourism reform plans: what they mean for international patients",
+    description:
+      "A parliamentary committee wants clearer hospital prices, easier visas and a multilingual complaints system for foreign patients. What could change for you.",
+    keywords: [
+      "India medical tourism reforms",
+      "medical tourism India news",
+      "India hospital price transparency foreign patients",
+      "medical visa India green corridor",
+    ],
+    category: "Destination",
+    published: "2027-01-01",
+    updated: "2027-01-01",
+    readingMinutes: 4,
+    summary:
+      "In December 2026 an Indian parliamentary committee asked for published indicative prices, simpler visas, better insurance links and a grievance system for foreign patients. These are recommendations, not rules yet. Here is what they could change and how to protect yourself today.",
+    body: [
+      {
+        type: "p",
+        text: "India is treating more foreign patients than ever. Government figures show over 5.06 lakh (about 506,000) foreign arrivals for medical purposes in 2025. From January to October 2026 there were already over 5.20 lakh, more than the whole of the year before.",
+      },
+      {
+        type: "p",
+        text: "Two things happened in December 2026 that could shape how that care works. Here is a plain summary for patients.",
+      },
+      { type: "h2", text: "What happened in December 2026" },
+      {
+        type: "ul",
+        items: [
+          "3 December: India's Ministry of Tourism held the first meeting of the reconstituted National Medical and Wellness Tourism Promotion Board. The board was first set up in 2015. Quality accreditation, visa facilitation and insurance were on the agenda.",
+          "29 December: Parliament's Committee on Estimates presented a report on medical value travel in the Lok Sabha. It named the main problems as scattered administration, weak insurance portability, limited global recognition of Indian accreditation, unclear pricing and poor ways to complain.",
+        ],
+      },
+      { type: "h2", text: "What the committee recommends" },
+      {
+        type: "ul",
+        items: [
+          "Prices: show indicative treatment prices on the government's medical and wellness travel portal, and make hospital packages public.",
+          "One portal: merge the existing government portals for foreign patients into one.",
+          "Visas: create 'green corridors' from the airport to the hospital for medical visa holders, and review medical and AYUSH visa fees. The report notes that Thailand and Turkey offer free medical visas.",
+          "Insurance: India's insurance regulator (IRDAI) should work on international portability, and foreign insurers should be able to sign up NABH- and JCI-accredited Indian hospitals directly.",
+          "Safety: a dedicated multilingual grievance system covering treatment, pricing and immigration, plus a standing mechanism to support foreign patients in emergencies, including repatriation.",
+          "Leadership: the Ministry of Health and Family Welfare as lead ministry, with the Ministry of AYUSH overseeing wellness travel.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The report also points to gaps. Yoga and naturopathy practitioners have no national registration law. Exam-prep summaries of the report add that many medical travel agents are unaccredited and that some exploit travellers.",
+      },
+      { type: "h2", text: "What this means for you right now" },
+      {
+        type: "p",
+        text: "A committee report is advice to the government. None of these ideas is a rule yet, and there is no date for them. Plan your trip on the system as it works today.",
+      },
+      {
+        type: "ol",
+        items: [
+          "Get a written, itemised quote. Ask what it includes: surgeon, implants, room, tests, medicines and follow-up. Ask what happens to the price if you need extra days.",
+          "Check accreditation yourself. Our guide to [NABH and JCI](/blog/nabh-vs-jci-accreditation) explains both. US health authorities remind patients that accreditation does not guarantee a good outcome, so also ask about the surgeon's experience.",
+          "Use the right visa. Our [e-Medical visa guide](/blog/india-e-medical-visa-guide) covers the current steps.",
+          "Choose a facilitator carefully. Our [10-point checklist](/blog/how-to-choose-medical-tourism-facilitator) shows what to ask.",
+          "Plan for problems. Ask who to contact if something goes wrong, check your travel insurance covers treatment complications, and get copies of your medical records in English before you fly home.",
+          "Leave enough time. Your surgeon decides when it is safe to fly. The CDC notes that patients should not fly for 10 days after chest or abdominal surgery, and some operations need longer.",
+        ],
+      },
+      { type: "h2", text: "The bottom line" },
+      {
+        type: "p",
+        text: "If the proposals go ahead, foreign patients could get clearer prices, smoother arrivals and a formal place to complain. That would be real progress. Until then, the safeguards are the ones you build in yourself. If you would like a clear, itemised estimate, you can [ask us for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical or legal advice. Policies can change. Talk to your own doctor before deciding on treatment abroad, and keep taking any prescribed medicines unless your doctor tells you otherwise.",
+      },
+    ],
+    faq: [
+      {
+        q: "Are hospital prices in India now published by the government?",
+        a: "Not yet. A parliamentary committee recommended in December 2026 that indicative prices be shown on the government portal, but this is a recommendation, not a rule.",
+      },
+      {
+        q: "Is the medical visa for India free?",
+        a: "No. The committee asked the government to review medical and AYUSH visa fees, noting that Thailand and Turkey offer free medical visas. Check the official e-Visa portal for current fees.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "The Indian Express (via KioskNews): India eyes global medical tourism boom, set to fix hospital pricing, visas and patient safety",
+        url: "https://kiosknews.app/article/8641014e7e61dbb8",
+      },
+      {
+        title:
+          "PIB: First meeting of the reconstituted National Medical and Wellness Tourism Promotion Board (3 December 2026)",
+        url: "https://pib.gov.in/PressReleasePage.aspx?PRID=2345340",
+      },
+      {
+        title:
+          "NextIAS Daily Current Affairs: India eyes global medical tourism boom (30 December 2026)",
+        url: "https://www.nextias.com/ca/wp-content/uploads/2026/12/DCA_30-12-2026.pdf",
+      },
+      {
+        title: "CDC Yellow Book 2026: Medical tourism",
+        url: "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:

@@ -8,6 +8,120 @@ const d = "2026-12-11";
 
 export const morePosts: Post[] = [
   {
+    slug: "cosmetic-surgery-abroad-safety",
+    title: "Cosmetic surgery abroad: what recent CDC research means for safety",
+    description:
+      "What a 2026 CDC review found about infections after cosmetic surgery abroad, and the checks, questions and recovery time that lower your risk.",
+    keywords: [
+      "cosmetic surgery abroad safety",
+      "cosmetic surgery India risks",
+      "infection after surgery abroad",
+      "plastic surgery tourism",
+    ],
+    category: "Travel",
+    published: "2027-01-02",
+    updated: "2027-01-02",
+    readingMinutes: 5,
+    summary:
+      "A 2026 CDC review linked some cosmetic procedures done away from home to serious infections. Most trips go well, but the risks are real. Here is what the research found and how to plan more safely.",
+    body: [
+      {
+        type: "p",
+        text: "Cosmetic surgery is one of the most common reasons people travel abroad for treatment. It can cost less than at home. But a cheaper price is only worth it if the care is safe, and recent research is a useful reminder of what can go wrong.",
+      },
+      { type: "h2", text: "What the CDC found" },
+      {
+        type: "p",
+        text: "In June 2026, the US Centers for Disease Control and Prevention (CDC) published a review of its own investigations from 2014 to 2024. It looked at US residents who had problems after travelling for procedures such as liposuction, tummy tucks, breast augmentation and buttock augmentation.",
+      },
+      {
+        type: "ul",
+        items: [
+          "21 CDC consultations involved about 145 patients with complications, at clinics both inside and outside the US.",
+          "20 of those consultations involved infections after surgery. 12 involved a slow-growing germ called nontuberculous mycobacteria, which can be hard to treat.",
+          "Four consultations involved patient deaths.",
+          "Where CDC checked infection control, it found serious gaps in cleaning, hand hygiene, protective equipment and the cleaning of surgical instruments.",
+        ],
+      },
+      {
+        type: "p",
+        text: "These numbers are small next to the many people who travel for treatment each year. India alone received more than 520,000 foreign patients from January to October 2026, according to Ministry of Tourism figures. But the review shows a pattern: most problems came back to infection control at the clinic, and to patients not being ready for complications.",
+      },
+      { type: "h2", text: "Check the clinic and the surgeon" },
+      {
+        type: "ul",
+        items: [
+          "Look for hospital accreditation. In India, that means NABH, or JCI for some hospitals. Accreditation is a good sign, but the CDC notes it does not guarantee a good result. Our guide to [NABH and JCI](/blog/nabh-vs-jci-accreditation) explains the difference.",
+          "Ask about the surgeon's training, qualifications and how many of your procedure they have done.",
+          "Speak to the surgeon yourself, not only to a sales team. The NHS advises two consultations before surgery, with time in between to think.",
+          "Ask where the operation will take place. A hospital theatre is different from a small clinic room.",
+          "Ask to see before-and-after photos, and ask how complications are handled and who pays for them.",
+        ],
+      },
+      { type: "h2", text: "Plan your recovery, not a holiday" },
+      {
+        type: "p",
+        text: "The weeks after surgery are when infections and blood clots show up. Both the NHS and CDC advise against treating recovery as a holiday. That means no alcohol, sunbathing, swimming or long tours while the wounds heal.",
+      },
+      {
+        type: "p",
+        text: "Flying is another risk, because surgery and long flights both raise the chance of blood clots. As a general guide, the NHS suggests waiting 5–7 days after breast surgery or liposuction, and 7–10 days after a tummy tuck or facial surgery. The CDC advises 10 days after chest or abdominal surgery. Your surgeon should set your date. See our guide to [flying after surgery](/blog/flying-after-surgery-blood-clots).",
+      },
+      { type: "h2", text: "Before you go, and after you return" },
+      {
+        type: "ol",
+        items: [
+          "Talk to your own doctor before you book. The CDC suggests seeing a travel medicine specialist 4–6 weeks before you travel, and making sure your vaccines are up to date, especially hepatitis B.",
+          "Check your insurance. Standard travel insurance normally does not cover surgical complications, so you may need extra cover, including medical evacuation.",
+          "Ask for a copy of your medical records in English, and give them to your doctor at home.",
+          "Know the warning signs: redness, swelling, discharge, fever or a wound that does not heal. Some infections appear weeks later. Get help quickly, and tell your doctor where you had surgery.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you are weighing up cosmetic surgery in India, we can help you compare accredited hospitals and plan a safe recovery stay. [Ask for a free quote](/#contact).",
+      },
+      {
+        type: "note",
+        text: "General information, not medical advice. Talk to your own doctor and your surgeon about whether a procedure, and travel for it, is right for you.",
+      },
+    ],
+    faq: [
+      {
+        q: "Is cosmetic surgery abroad safe?",
+        a: "It can be, but no surgery is risk-free. A 2026 CDC review linked some procedures done away from home to serious infections, often tied to poor infection control. Checking accreditation, meeting the surgeon and planning your recovery lower the risk.",
+      },
+      {
+        q: "How soon can I fly home after cosmetic surgery?",
+        a: "NHS guidance suggests 5–7 days after breast surgery or liposuction, and 7–10 days after a tummy tuck or facial surgery. The CDC advises 10 days after chest or abdominal surgery. Your surgeon decides your date.",
+      },
+      {
+        q: "Does travel insurance cover complications from cosmetic surgery?",
+        a: "Usually not. The NHS notes that standard travel insurance normally excludes surgical complications, so check the clinic's cover and consider specialist insurance.",
+      },
+    ],
+    sources: [
+      {
+        title:
+          "CDC: Adverse outcomes linked to travel-related cosmetic procedures (June 2026)",
+        url: "https://www.cdc.gov/media/releases/2026/cdc-highlights-adverse-outcomes-linked-to-travel-related-cosmetic-procedures.html",
+      },
+      {
+        title: "CDC Yellow Book 2026: Medical tourism",
+        url: "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html",
+      },
+      {
+        title: "NHS: Cosmetic surgery abroad",
+        url: "https://www.nhs.uk/tests-and-treatments/cosmetic-procedures/advice/cosmetic-surgery-abroad/",
+      },
+      {
+        title:
+          "Business Standard: India's medical tourism grows as hospitals diversify overseas markets",
+        url: "https://www.business-standard.com/industry/news/india-s-medical-tourism-grows-as-hospitals-diversify-overseas-markets-126122801188_1.html",
+      },
+    ],
+  },
+  {
     slug: "hip-replacement-cost-india",
     title: "Hip replacement in India: 2026 costs, recovery and travel planning",
     description:
